@@ -5,7 +5,7 @@ const SIM_COMMON = 'Tap any readout (the boxes of numbers) to see what it means.
 
 export const GUIDE = {
   home: { title: 'Home', what: 'Your starting point: a note from Mom & Dad, tonight’s sky, where you left off, your progress and what to try next. Every part of K-Lab is one tap from here.',
-    how: ['Tonight: the Moon, the best planet to look for and the next ISS pass you can see, for your location (set it in Sky).', 'Carry on: the last places you opened. Your progress: problems solved and game results. Suggested next: the topic to revise first.', 'Simulation Lab: interactive physics, each built on a stated mathematical model.', 'The menu: Home, Lab (simulations and the two games), Study (problems, formulas, maths tools), Notebook (notes, saved experiments, Insights) and Sky.', 'Settings (top right): backup, offline status, and the AI tutor choice.', 'The ⓘ button at the top of any screen opens a card like this one; the ☾ button next to it changes the colours (Dark, Midnight blue, Light).'],
+    how: ['Tonight: the Moon, the best planet to look for and the next ISS pass you can see, for your location (set it in Sky).', 'Physics today: the newest physics and space stories; tap for the full list. Carry on: the last places you opened. Your progress: problems solved and game results. Suggested next: the topic to revise first.', 'Simulation Lab: interactive physics, each built on a stated mathematical model.', 'The menu: Home, Lab (simulations and the two games), Study (problems, formulas, maths tools), Notebook (notes, saved experiments, Insights) and Sky.', 'Settings (top right): backup, offline status, and the AI tutor choice.', 'The ⓘ button at the top of any screen opens a card like this one; the ☾ button next to it changes the colours (Dark, Midnight blue, Light).'],
     nums: ['SIM-01 · PHY111 on a card means simulation 1, linked to your PHY111 course.', '“Advanced exploration” marks material from later-year courses: a first look, not first-year work.'],
     try: 'Open “Start here” for a one-page tour, then try Kepler orbits.' },
   lab: { title: 'Lab: all simulations', what: 'Every simulation, grouped: classical and relativity, Quantum World, computational physics and experimental (lab-session) tools.',
@@ -84,6 +84,10 @@ export const GUIDE = {
     try: 'Spring period: see which input contributes most, and how much better the result gets if you halve that uncertainty.' },
 
   // ---------- study ----------
+  news: { title: 'Physics today', what: 'Physics and space news from the past week, from trusted science sources, updated every morning and evening. Each story links to the full article and to the part of K-Lab it connects to.',
+    how: ['Tap a topic (Space, Mechanics, Electromagnetism, Light, Quantum) to see only those stories.', '“Read at …” opens the full story on the source’s own website.', 'The blue button takes you to the matching simulation, game or problems in K-Lab.', 'A blue dot marks stories you have not seen before. The list ends when you are up to date: no endless scrolling.'],
+    nums: ['Sources: ESA, NASA, ScienceDaily, Phys.org, APS Physics, Quanta Magazine, CERN, and Government of India space and science releases (ISRO and others).', 'Only the headline and a short summary are stored in K-Lab; the full article stays on the source’s website.'],
+    try: 'Pick a Space story, read it, then tap its blue button to try the physics yourself.' },
   study: { title: 'Study', what: 'Problem sets for your courses, maths tools with pictures, and the Formula Explorer.',
     how: ['Pick a course to see its problems by topic.', 'Formula Explorer: every formula with its symbols explained.', 'Studio tools: plotter, 3D surfaces, matrix visualiser and slope fields.'],
     nums: ['“N solved” on each course counts problems solved without revealing the solution.'],
@@ -135,7 +139,8 @@ export const START = {
   hello: 'Hi Kavin. K-Lab is a physics lab, problem book and sky guide built around your BSc courses at Ahmedabad University. Everything runs on this device and works offline.',
   areas: [
     ['#/lab', 'Lab', 'Interactive simulations: orbits, chaos, fields, relativity, optics, quantum, and the computational and lab-session tools. Each states its exact model and checks its own accuracy.'],
-    ['#/study', 'Study', 'PHY111, PHY112, MAT281, MAT256 and MAT248 problems with hints and full solutions; the Formula Explorer; maths tools with 3D pictures.'],
+    ['#/study', 'Study', 'MAT281/MAT283, PHY121, PHY111, PHY112, MAT256 and MAT248 problems with hints and full solutions; the Formula Explorer; maths tools with 3D pictures.'],
+    ['#/news', 'Physics today', 'Physics and space news from the past week, updated morning and evening, each story linked to the matching part of K-Lab.'],
     ['#/sky', 'Sky', 'Tonight’s sky over Ahmedabad: planets, Moon, stars and when to see the Space Station.'],
     ['#/notebook', 'Notebook', 'Notes with maths and a calculator; saved experiments; Compare, Export and Insights.'],
     ['#/play', 'Play (in Lab)', 'Two physics games: Slingshot (space missions with gravity assists) and Photon (light puzzles with mirrors, prisms and lenses). Find them at the top of the Lab page.'],

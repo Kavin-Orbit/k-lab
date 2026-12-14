@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T06:33:51.094Z",
+ "date": "2026-12-14T07:57:08.104Z",
  "results": [
   {
    "module": "Gauss (2D)",
@@ -183,7 +183,7 @@
    "value": "2.33e-13",
    "threshold": "< 1e-10",
    "pass": true,
-   "detail": "6001 grid points, 10500 steps, 1.1 s"
+   "detail": "6001 grid points, 10500 steps, 1.2 s"
   },
   {
    "module": "Tunnelling",

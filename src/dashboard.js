@@ -35,6 +35,7 @@ export function render(root, { VERSION, SIMNAME, cardsHTML }) {
       <div class="panel" id="dProg"><div class="code">YOUR PROGRESS</div><div id="dProgIn" class="small muted" style="margin-top:6px">…</div></div>
       <div class="panel" id="dNext"><div class="code">SUGGESTED NEXT</div><div id="dNextIn" class="small muted" style="margin-top:6px">…</div></div>
     </div>
+    <div id="dNews"></div>
     <div id="dApod"></div>
     ${cardsHTML}
     <div class="small muted" style="margin-top:18px">K-Lab ${esc(VERSION)}</div>`;
@@ -84,6 +85,9 @@ export function render(root, { VERSION, SIMNAME, cardsHTML }) {
     if (I.revise.length) { const r = I.revise[0]; ne.classList.remove('muted'); ne.innerHTML = `<div><b>${esc(r.topic)}</b> <span class="code">${esc(r.course)}</span></div><div class="small muted" style="margin:2px 0 8px">${esc(r.why)}</div><a class="btn g sm" href="#/study/p/${esc(r.retry[0])}">Try ${esc(r.retry[0])} again</a>`; }
     else { const first = Object.keys(problems).find(id => !by[id]); ne.innerHTML = first ? `Start a problem set: <a href="#/study/p/${esc(first)}">${esc(first)}</a>. Suggestions appear here once you have tried a few.` : 'Everything attempted. Try the games, or the Formula Explorer.'; }
   })();
+
+  // ---- Physics today (CR-09): three newest headlines, once the first news file exists
+  import('./news.js').then(N => N.card(root.querySelector('#dNews'))).catch(() => {});
 
   // ---- NASA picture of the day (only when the daily file is present)
   (async () => { try { const r = await fetch('data/apod.json', { cache: 'no-cache' }); if (!r.ok) return; const a = await r.json(); if (!a || !a.title) return;

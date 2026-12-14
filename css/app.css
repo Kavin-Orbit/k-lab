@@ -262,3 +262,20 @@ body.sky-dark canvas{background:transparent}
 #skyStage .iconbtn{font-size:20px;color:var(--tx)} #skyStage .ztxt{align-self:center;font:500 12px var(--mono);color:#9DA5B1;margin-right:4px}
 #main [data-del]{min-width:40px;min-height:40px}
 .gbanner .btn{min-height:40px;min-width:40px}
+/* CR-09 · Physics today */
+.nchips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.nchip{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--tx);font:500 14px var(--sans);cursor:pointer}
+.nchip.on{background:var(--blue);border-color:var(--blue);color:#06121F;font-weight:600}
+:root[data-theme=light] .nchip.on{color:#FFFFFF}
+.nlist{display:grid;gap:10px;max-width:780px}
+.nitem{padding:14px 16px}
+.nmeta{display:flex;justify-content:space-between;gap:10px;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--mu);text-transform:uppercase}
+.ntag{color:var(--amber)}
+.ndot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:7px;vertical-align:1px}
+.nt{font:600 17px/1.32 var(--sans);margin:8px 0 6px;letter-spacing:0}
+.nsum{font-size:14.5px;line-height:1.5;color:var(--mu);margin:0}
+.nbtns{gap:8px;flex-wrap:wrap;margin-top:10px}
+.nbtns .nk{color:var(--blue)}
+.nend{text-align:center;color:var(--mu);font-size:14px;margin:16px 0 8px;max-width:780px}
+#dNews:empty{display:none}
+.ncard{margin-top:12px}

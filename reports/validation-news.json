@@ -1,0 +1,102 @@
+{
+ "results": [
+  {
+   "module": "Physics today",
+   "name": "All eight source formats read (RSS 2.0, RDF with dc:date, undated government feed, CDATA, Atom)",
+   "value": "ESA 2, NASA 1, ScienceDaily 5, Phys.org 2, APS Physics 5, Quanta Magazine 1, CERN 1, Government of India 1",
+   "threshold": "every source ok",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Only the last 7 days are kept",
+   "value": "old ESA story dropped",
+   "threshold": "dropped",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "NASA picture-of-the-day entries are skipped (they have their own card)",
+   "value": "none",
+   "threshold": "none",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Unsafe links (javascript:) are rejected",
+   "value": "rejected",
+   "threshold": "rejected",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "CERN community news filtered out, physics kept",
+   "value": "['ATLAS dives deeper into di-Higgs']",
+   "threshold": "relay race out, di-Higgs in",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Government of India feed: only space/science releases kept, dated when first seen",
+   "value": "['ISRO successfully completes hot test of ']",
+   "threshold": "1 ISRO release, other ministries out",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Same headline from two sources shown once",
+   "value": "1",
+   "threshold": "1",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "At most 4 stories from one source; at most 15 in all; newest first",
+   "value": "4 per source, 15 total",
+   "threshold": "≤ 4, ≤ 15, sorted",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Summaries are plain text (HTML and entities removed, boilerplate removed) and at most 220 characters",
+   "value": "all clean",
+   "threshold": "all clean",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Topics and K-Lab links for 8 sample stories (e.g. BepiColombo → Space + Slingshot, power grids → Electromagnetism + PHY112)",
+   "value": "all as expected",
+   "threshold": "all as expected",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Every K-Lab link the news can use is a real screen of the app",
+   "value": "all valid",
+   "threshold": "all valid",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "A broken feed and a missing feed: the other sources carry on",
+   "value": "ESA down, CERN down",
+   "threshold": "2 down, file still written",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Every source down: the previous file is kept unchanged",
+   "value": "Previous story",
+   "threshold": "Previous story",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "An undated release keeps its first-seen date on the evening run",
+   "value": "2026-12-14T00:35+00:00",
+   "threshold": "2026-12-14T00:35",
+   "pass": true
+  }
+ ]
+}

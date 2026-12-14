@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-14T07:57:17.631Z",
+ "results": [
+  {
+   "module": "Physics today",
+   "name": "Outside links: only http(s) addresses are opened (7 cases incl. javascript:, data:, injected quotes)",
+   "value": "all correct",
+   "threshold": "exact",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Links into K-Lab: only known screens (8 cases)",
+   "value": "all correct",
+   "threshold": "exact",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Topic buttons filter the list (All shows every story)",
+   "value": "all:4 space:2 mechanics:0 em:1 light:0 quantum:0",
+   "threshold": "all:4 space:2 em:1 others:0",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "New-story count",
+   "value": "2",
+   "threshold": "2",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "“Updated” wording: this morning / yesterday evening / days ago",
+   "value": "updated 06:05 this morning | updated yesterday evening | updated 4 days ago",
+   "threshold": "updated 06:05 this morning | updated yesterday evening | updated 4 days ago",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "“Next update” follows the India-time schedule (06:05 and 18:05)",
+   "value": "next update in the morning | next update this evening | next update in the morning",
+   "threshold": "morning | evening | morning",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Old-news notice after 2 days without an update",
+   "value": "false, true, true",
+   "threshold": "false, true, true",
+   "pass": true
+  }
+ ]
+}
