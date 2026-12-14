@@ -38,10 +38,11 @@ export function render(root, { VERSION }) {
         <a class="dtile" href="#/study" id="tProg"><span class="code">PROGRESS</span><span class="da" aria-hidden="true">→</span><span class="dv"><span class="dring" style="--p:0"><b>0</b></span></span><span class="dm">…</span></a>
         <a class="dtile" href="#/play" id="tPlay"><span class="code">PLAY</span><span class="da" aria-hidden="true">→</span><span class="dv">…</span><span class="dm"></span></a>
       </div>
+      <div id="dOpp"></div>
       <div id="dNews"></div>
     </div>
     <div id="dApod"></div>
-    <div class="small muted" style="margin-top:18px">K-Lab ${esc(VERSION)} · <a href="#/start">Tour of K-Lab</a></div>`;
+    <div class="small muted" style="margin-top:18px">K-Lab ${esc(VERSION)} · <a href="#/opps">Opportunities</a> · <a href="#/start">Tour of K-Lab</a></div>`;
   const note = root.querySelector('#dNote'); try { if (!noteSeen) localStorage.setItem('klab.noteSeen', '1'); } catch (e) { }
   const set = (id, v, m, href) => { const t = root.querySelector('#' + id); if (!t || !t.isConnected) return; if (v != null) t.querySelector('.dv').innerHTML = v; if (m != null) t.querySelector('.dm').innerHTML = m; if (href) t.href = href; };
   let rec = []; try { rec = JSON.parse(localStorage.getItem('klab.recent') || '[]'); } catch (e) { }
@@ -105,6 +106,9 @@ export function render(root, { VERSION }) {
     if (!n || !n.items.length) { set('tNews', 'Soon', 'Physics news arrives with the next update'); return; }
     const k = N.newCount(n.items); set('tNews', k ? `<span style="color:var(--blue)">${k}</span> new` : `${n.items.length} stories`, esc(n.items.slice(0, 3).map(i => i.title.split(/[:,]/)[0]).join(' · ')));
     N.topStory(root.querySelector('#dNews'), n); }).catch(() => {});
+
+  // ---- next deadline (CR-11)
+  import('./opps.js').then(O => O.homeLine(root.querySelector('#dOpp'))).catch(() => {});
 
   // ---- NASA picture of the day (only when the daily file is present)
   (async () => { try { const r = await fetch('data/apod.json', { cache: 'no-cache' }); if (!r.ok) return; const a = await r.json(); if (!a || !a.title) return;

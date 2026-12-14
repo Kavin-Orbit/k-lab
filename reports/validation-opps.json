@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-14T10:22:20.083Z",
+ "results": [
+  {
+   "module": "Opportunities",
+   "name": "Every programme is complete: 13 fields, a valid year, country and type (24 programmes)",
+   "value": "all complete",
+   "threshold": "0 incomplete",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Programme ids are unique",
+   "value": "unique",
+   "threshold": "unique",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Every official link is a plain https address",
+   "value": "all https",
+   "threshold": "all https",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Deadline dates are real dates (YYYY-MM-DD)",
+   "value": "all valid",
+   "threshold": "all valid",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Covers India and the countries Kavin asked about (Japan incl. Nagoya, Germany, UK, Singapore)",
+   "value": "India:12 Japan:4 Germany:3 Singapore:3 UK:1",
+   "threshold": "each ≥ 1, Nagoya listed",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Every year group has programmes (Year 1 now, Year 2, Years 3–4, after the BSc)",
+   "value": "now:5 y2:5 y34:9 after:5",
+   "threshold": "each ≥ 1",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Home deadline: the nearest one open now; passed ones are skipped; plan items count",
+   "value": "iypl → nius → nius",
+   "threshold": "iypl → nius → nius",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Deadline wording and day count (tomorrow 1, today 0, yesterday −1)",
+   "value": "today | tomorrow | in 42 days | in about 13 months | 5 Mar 2027 | 1 | 0 | -1",
+   "threshold": "… | 5 Mar 2027 | 1 | 0 | -1",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "Page shows every programme; Year 1 and country filters work",
+   "value": "24 all · 5 Year 1 · 4 Japan · 0 Year 1 in Japan",
+   "threshold": "24 · 5 · 4 · 0",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "“Add to my plan” is kept after reloading",
+   "value": "★ NIUS Physics / NIUS Astronomy",
+   "threshold": "NIUS only",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "390px: Home shows the next deadline and opens Opportunities; no sideways scrolling; no errors",
+   "value": "NEXT DEADLINE IYPL → PLANCKS 25 Jan 2027 · in 42 days (expec… · opens · overflow 0/0px · 0 errors",
+   "threshold": "deadline line · opens · 0 px · 0 errors",
+   "pass": true
+  },
+  {
+   "module": "Opportunities",
+   "name": "1280px: Home shows the next deadline and opens Opportunities; no sideways scrolling; no errors",
+   "value": "NEXT DEADLINE IYPL → PLANCKS 25 Jan 2027 · in 42 days (expec… · opens · overflow 0/0px · 0 errors",
+   "threshold": "deadline line · opens · 0 px · 0 errors",
+   "pass": true
+  }
+ ]
+}

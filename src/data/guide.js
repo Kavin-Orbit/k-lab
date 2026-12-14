@@ -4,7 +4,7 @@
 const SIM_COMMON = 'Tap any readout (the boxes of numbers) to see what it means. Buttons on the picture: save (disk) keeps this exact set-up in your Notebook · compare (two panels) sets what is on screen now beside a saved experiment · reset starts again · play/pause. Tap the equation to enlarge it. Model card (below the graphs) states the exact model, method and tests.';
 
 export const GUIDE = {
-  home: { title: 'Home', what: 'Your starting point, on one screen: the note from Mom & Dad, your next step, four tiles (tonight’s sky, physics news, your progress, the next game level) and today’s top story.',
+  home: { title: 'Home', what: 'Your starting point, on one screen: the note from Mom & Dad, your next step, four tiles (tonight’s sky, physics news, your progress, the next game level), your next opportunity deadline and today’s top story.',
     how: ['Your next step: the one most useful thing to do now: the tour at first, then the next problem in the course you are working on, or a topic to revise if answers have been going wrong. “Recently” lists the last places you opened.', 'Tonight: the best thing to see in the sky (the Space Station when it makes a good pass, otherwise a bright planet) and the Moon. Tap for the full sky map.', 'Physics today: how many new stories there are. Progress: problems solved and Slingshot stars. Play: the next level to try.', 'The menu at the bottom (or on the left on a laptop) goes to Lab, Study, Notebook and Sky.', 'Settings (top right): backup, offline status and the AI tutor choice. The ☾ button changes the colours.'],
     nums: ['The green ring fills as you solve problems across all courses. Problems where you opened the full solution first are not counted.'],
     try: 'Tap the note from Mom & Dad any time to read it again, then follow “Your next step”.' },
@@ -88,6 +88,10 @@ export const GUIDE = {
     how: ['Tap a topic (Space, Mechanics, Electromagnetism, Light, Quantum) to see only those stories.', '“Read at …” opens the full story on the source’s own website.', 'The blue button takes you to the matching simulation, game or problems in K-Lab.', 'A blue dot marks stories you have not seen before. The list ends when you are up to date: no endless scrolling.'],
     nums: ['Sources: ESA, NASA, ScienceDaily, Phys.org, APS Physics, Quanta Magazine, CERN, and Government of India space and science releases (ISRO and others).', 'Only the headline and a short summary are stored in K-Lab; the full article stays on the source’s website.'],
     try: 'Pick a Space story, read it, then tap its blue button to try the physics yourself.' },
+  opps: { title: 'Opportunities', what: 'Camps, research internships, competitions, scholarships and study abroad for a physics student, in India, Japan, Germany, Singapore, the UK and at CERN, marked by the year you can apply.',
+    how: ['Filter by when you can apply (Year 1 now, Year 2, Years 3–4, after the BSc) and by country.', '“+ Add to my plan” keeps a programme in My plan; its next deadline then shows on Home.', '“Official page ↗” opens the organiser’s website. Always confirm dates there before applying.'],
+    nums: ['A date marked “expected” follows last year’s pattern; “confirmed” means the organiser has published it.', 'The list was checked by hand on 14 December 2026.'],
+    try: 'Open Year 1 · now, add NIUS to your plan, and ask two AU teachers if they will write for you.' },
   study: { title: 'Study', what: 'Problem sets for your courses, maths tools with pictures, and the Formula Explorer.',
     how: ['Pick a course to see its problems by topic.', 'Formula Explorer: every formula with its symbols explained.', 'Studio tools: plotter, 3D surfaces, matrix visualiser and slope fields.'],
     nums: ['“N solved” on each course counts problems solved without revealing the solution.'],
@@ -140,6 +144,7 @@ export const START = {
   areas: [
     ['#/lab', 'Lab', 'Interactive simulations: orbits, chaos, fields, relativity, optics, quantum, and the computational and lab-session tools. Each states its exact model and checks its own accuracy.'],
     ['#/study', 'Study', 'MAT281/MAT283, PHY121, PHY111, PHY112, MAT256 and MAT248 problems with hints and full solutions; the Formula Explorer; maths tools with 3D pictures.'],
+    ['#/opps', 'Opportunities', 'Camps, research, competitions and study abroad, marked by the year you can apply, with deadlines on Home.'],
     ['#/news', 'Physics today', 'Physics and space news from the past week, updated morning and evening, each story linked to the matching part of K-Lab.'],
     ['#/sky', 'Sky', 'Tonight’s sky over Ahmedabad: planets, Moon, stars and when to see the Space Station.'],
     ['#/notebook', 'Notebook', 'Notes with maths and a calculator; saved experiments; Compare, Export and Insights.'],

@@ -116,6 +116,7 @@ async function placeLabel(p) {
   if (p[0] === 'study' && p[1] === 'tool' && TOOLS[p[2]]) return TOOLS[p[2]];
   if (p[0] === 'sky') return 'Tonight’s sky';
   if (p[0] === 'news') return 'Physics today';
+  if (p[0] === 'opps') return 'Opportunities';
   if (p[0] === 'notebook' && p[1] === 'note' && p[2]) { try { const n = await store.get('notes', p[2]); return 'Note: ' + ((n && n.title) || 'untitled'); } catch (e) { return 'A note'; } }
   if (p[0] === 'play' && p[2]) return (p[1] === 'slingshot' ? 'Slingshot' : 'Photon') + ' level ' + p[2];
   return null;
@@ -124,13 +125,14 @@ async function route() {
   const parts = (location.hash.replace(/^#\/?/, '') || 'home').split('/'); const main = $('#main'); applyTheme(parts[0] === 'sky'); if (parts[0] !== 'sky') document.body.classList.remove('sky-dark');
   placeLabel(parts).then(l => { if (l) import('./dashboard.js').then(D => D.remember(location.hash, l)); });
   if (unmount) { try { unmount(); } catch (e) { } unmount = null; }
-  const sec = parts[0] === 'settings' || parts[0] === 'start' || parts[0] === 'news' ? 'home' : parts[0] === 'play' ? 'lab' : parts[0];
+  const sec = parts[0] === 'settings' || parts[0] === 'start' || parts[0] === 'news' || parts[0] === 'opps' ? 'home' : parts[0] === 'play' ? 'lab' : parts[0];
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.k === sec));
   window.scrollTo(0, 0);
   if (parts[0] === 'sky') { const m = await import('./skyview.js'); unmount = m.mount(main); visit('sky'); return; }
   if (parts[0] === 'play') { const m = await import('./play.js'); unmount = m.mount(main, parts.slice(1)); if (parts[1]) visit('game-' + parts[1]); return; }
   if (parts[0] === 'notebook') { const m = await import('./notebook.js'); unmount = m.mount(main, parts.slice(1), SIMNAME); return; }
   if (parts[0] === 'news') { const m = await import('./news.js'); unmount = m.mount(main); return; }
+  if (parts[0] === 'opps') { const m = await import('./opps.js'); unmount = m.mount(main); return; }
   if (parts[0] === 'study') { const m = await import('./study.js'); unmount = m.mount(main, parts.slice(1)); return; }
   if (parts[0] === 'lab' && parts[1]) {
     const mod = MODS[parts[1]] ? await MODS[parts[1]]() : null;
