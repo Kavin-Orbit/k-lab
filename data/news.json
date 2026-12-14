@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:53+00:00",
+ "updated": "2026-12-14T09:07+00:00",
  "items": [
   {
    "id": "acfae67541b0",
@@ -80,16 +80,6 @@
    }
   },
   {
-   "id": "e5601e13022e",
-   "title": "How drones could help monitor livestock",
-   "summary": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas. Drones could make this task easier by providing an aerial…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-drones-livestock.html",
-   "date": "2026-12-12T02:20+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
    "id": "e7b4db4002af",
    "title": "Next-generation ALMA Band 6 receiver achieves first light",
    "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA…",
@@ -103,42 +93,16 @@
    }
   },
   {
-   "id": "eff0be95d6ba",
-   "title": "Motion of Free Falling Object",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "date": "2026-12-11T17:04+00:00",
+   "id": "b01935b22b29",
+   "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+   "summary": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+   "date": "2026-12-11T20:40+00:00",
    "topic": "mechanics",
    "klab": {
-    "href": "#/study/phy111",
-    "label": "Practise: PHY111"
-   }
-  },
-  {
-   "id": "e38876faaafc",
-   "title": "Free Fall without Air Resistance",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-   "date": "2026-12-11T17:04+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/projectile",
-    "label": "Try: air drag"
-   }
-  },
-  {
-   "id": "e2073fb23252",
-   "title": "Falling Object with Air Resistance",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-   "date": "2026-12-11T17:04+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/projectile",
-    "label": "Try: air drag"
+    "href": "#/play/photon",
+    "label": "Play: Photon"
    }
   },
   {
@@ -192,6 +156,45 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
+  },
+  {
+   "id": "3ca53c14e317",
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+   "source": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "date": "2026-12-10T09:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "9e3e05c57ffe",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory…",
+   "source": "Quanta Magazine",
+   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "date": "2026-12-09T17:05+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "d01a9c2b0a8f",
+   "title": "Snapshot: Roman’s Space Safari",
+   "summary": "NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.170",
+   "date": "2026-12-09T10:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
   }
  ],
  "sources": [
@@ -203,7 +206,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 3
+   "kept": 0
   },
   {
    "source": "ScienceDaily",
@@ -213,7 +216,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 30
+   "kept": 22
   },
   {
    "source": "APS Physics",
