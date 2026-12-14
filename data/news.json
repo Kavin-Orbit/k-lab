@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-14T09:07+00:00",
+ "updated": "2026-12-14T14:36+00:00",
  "items": [
+  {
+   "id": "74b6d1800b94",
+   "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+   "summary": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away…",
+   "source": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+   "date": "2026-12-14T14:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "b3f09f4bc251",
+   "title": "Tiny wires that outperform copper could revolutionize computer chips",
+   "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "date": "2026-12-14T11:31+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "b3c539a98946",
+   "title": "Diamonds aren’t forever at eight times the speed of sound",
+   "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+   "date": "2026-12-14T04:16+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/projectile",
+    "label": "Try: air drag"
+   }
+  },
   {
    "id": "acfae67541b0",
    "title": "Scientists capture the first moments of electron motion in liquids",
@@ -51,32 +90,6 @@
    "klab": {
     "href": "#/play/photon",
     "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "615ebd96dfc0",
-   "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-   "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-   "date": "2026-12-12T13:45+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/study/formulas",
-    "label": "Formula Explorer"
-   }
-  },
-  {
-   "id": "dcf3fbe2b999",
-   "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-   "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-   "date": "2026-12-12T13:22+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/pendulum",
-    "label": "Try: double pendulum"
    }
   },
   {
@@ -182,26 +195,13 @@
     "href": "#/lab/box",
     "label": "Try: particle in a box"
    }
-  },
-  {
-   "id": "d01a9c2b0a8f",
-   "title": "Snapshot: Roman’s Space Safari",
-   "summary": "NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.170",
-   "date": "2026-12-09T10:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "NASA",
@@ -211,7 +211,7 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "Phys.org",
@@ -221,7 +221,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "Quanta Magazine",
