@@ -131,5 +131,71 @@ add(30, T7, 'Green’s theorem', r'Evaluate $\displaystyle\oint_C (x^2-y)\,dx+(x
     [r'$Q_x-P_y=2$, constant.', r'$\oint=2\times\pi\cdot2^2=8\pi\approx25.13$.'],
     lambda: integrate(((2*cos(t))**2 - 2*sin(t))*(-2*sin(t)) + (2*cos(t) + (2*sin(t))**2)*(2*cos(t)), (t, 0, 2*pi)), viz={'type': 'field', 'P': 'x^2-y', 'Q': 'x+y^2', 'range': [-3, 3], 'circle': 2})
 
+
+# ---------- CR-08 (14 Dec 2026): calculus top-up aligned to MAT281 / MAT283 sessions
+u, v, n_ = symbols('u v n', positive=True)
+L1, L2, L3, L4 = 'Limits and continuity', 'Series and convergence', 'Taylor series', 'Change of variables'
+L5 = 'Gauss’s and Stokes’ theorems'
+add(31, L1, 'A limit that depends on the path', r'Let $f(x,y)=\dfrac{xy}{x^2+y^2}$. Find the limit of $f$ as $(x,y)\to(0,0)$ along the line $y=x$, and along the line $y=2x$. What does this tell you about $\lim_{(x,y)\to(0,0)}f$?', '1/2, 2/5',
+    [r'On the line $y=mx$, substitute $y=mx$ and simplify before letting $x\to0$.', r'Along $y=mx$: $f=\dfrac{mx^2}{x^2+m^2x^2}=\dfrac{m}{1+m^2}$.', r'Put $m=1$ and $m=2$. If two paths give different values, the limit does not exist.'],
+    [r'Along $y=mx$: $$f(x,mx)=\frac{m x^2}{(1+m^2)x^2}=\frac{m}{1+m^2},$$ a constant.', r'$m=1$ gives $\tfrac12$; $m=2$ gives $\tfrac25=0.4$.', r'Two paths into the origin give different values, so $\lim_{(x,y)\to(0,0)}f$ does not exist. In two variables a limit must agree along every path, not just the axes.'],
+    lambda: [limit((x*y/(x**2 + y**2)).subs(y, m*x), x, 0) for m in (1, 2)], fmt='two numbers separated by commas')
+add(32, L1, 'Filling the hole', r'Define $f(x,y)=\dfrac{\sin(x^2+y^2)}{x^2+y^2}$ for $(x,y)\neq(0,0)$ and $f(0,0)=c$. Which value of $c$ makes $f$ continuous at the origin?', '1',
+    [r'The function depends only on $r^2=x^2+y^2$. Use polar coordinates.', r'As $(x,y)\to(0,0)$, $r\to0$ along every path at once.', r'$\lim_{r\to0}\dfrac{\sin r^2}{r^2}$: use $\sin u\approx u$ for small $u$.'],
+    [r'With $u=x^2+y^2=r^2$, $f=\dfrac{\sin u}{u}$, and $u\to0$ however we approach the origin.', r'$\dfrac{\sin u}{u}\to1$ (Taylor: $\sin u=u-u^3/6+\dots$). So the limit exists and equals 1; choosing $c=1$ makes $f$ continuous.'],
+    lambda: limit(sin(r**2)/r**2, r, 0), viz={'type': 'surface', 'f': 'sin(x^2+y^2+0.000001)/(x^2+y^2+0.000001)', 'range': [-3, 3]})
+add(33, L2, 'Ratio test and the sum', r'For the series $\displaystyle\sum_{n=1}^{\infty}\frac{n^2}{3^n}$, find $L=\lim_{n\to\infty}\left|\dfrac{a_{n+1}}{a_n}\right|$. The series converges; given that $\sum n^2x^n=\dfrac{x(1+x)}{(1-x)^3}$ for $|x|<1$, find its sum. Enter $L$ and the sum.', '1/3, 3/2',
+    [r'$\dfrac{a_{n+1}}{a_n}=\dfrac{(n+1)^2}{3^{n+1}}\cdot\dfrac{3^n}{n^2}$.', r'This simplifies to $\dfrac13\left(1+\dfrac1n\right)^2$. $L<1$ means convergence.', r'For the sum, put $x=\tfrac13$ in the given formula.'],
+    [r'$$\frac{a_{n+1}}{a_n}=\frac13\left(\frac{n+1}{n}\right)^2\to\frac13=L<1,$$ so the series converges by the ratio test.', r'Sum: $\dfrac{\tfrac13\cdot\tfrac43}{(\tfrac23)^3}=\dfrac{4/9}{8/27}=\dfrac32$.'],
+    lambda: [limit(((n_ + 1)**2/3**(n_ + 1))/(n_**2/3**n_), n_, oo), summation(n_**2/3**n_, (n_, 1, oo))], fmt='two numbers separated by commas')
+add(34, L2, 'Integral test', r'Use the integral test on $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^{3/2}}$: evaluate $\displaystyle\int_1^{\infty}\frac{dx}{x^{3/2}}$. Does the series converge, and what upper bound for its sum does this give?', '2',
+    [r'$f(x)=x^{-3/2}$ is positive and decreasing for $x\ge1$, so the integral test applies.', r'An antiderivative of $x^{-3/2}$ is $-2x^{-1/2}$.', r'Evaluate from 1 to $\infty$. A finite answer means the series converges.'],
+    [r'$$\int_1^{\infty}x^{-3/2}\,dx=\Big[-2x^{-1/2}\Big]_1^{\infty}=0-(-2)=2.$$', r'The integral is finite, so the series converges (it is a $p$-series with $p=\tfrac32>1$).', r'Bound: $\sum_{n\ge1}n^{-3/2}\le 1+\int_1^\infty x^{-3/2}dx=3$. (The true sum is $\zeta(3/2)\approx2.612$.)'],
+    lambda: integrate(x**Rational(-3, 2), (x, 1, oo)))
+add(35, L2, 'Radius of convergence', r'Find the radius of convergence $R$ of the power series $\displaystyle\sum_{n=1}^{\infty}\frac{(x-2)^n}{n\,4^n}$.', '4',
+    [r'Apply the ratio test to $|a_{n+1}/a_n|$ with $x$ kept as a variable.', r'The ratio tends to $\dfrac{|x-2|}{4}$.', r'Convergence needs this to be below 1.'],
+    [r'$$\left|\frac{a_{n+1}}{a_n}\right|=\frac{|x-2|}{4}\cdot\frac{n}{n+1}\to\frac{|x-2|}{4}.$$', r'The series converges when $|x-2|<4$, so $R=4$ (centre 2).', r'At the ends: $x=6$ gives the harmonic series (diverges); $x=-2$ gives the alternating harmonic series (converges). Interval: $[-2,6)$.'],
+    lambda: limit((1/(n_*4**n_))/(1/((n_ + 1)*4**(n_ + 1))), n_, oo))
+add(36, L3, 'A Maclaurin series by multiplication', r'Find the Maclaurin series of $f(x)=e^x\sin x$ up to the $x^3$ term. Enter the coefficients of $x$, $x^2$ and $x^3$.', '1, 1, 1/3',
+    [r'Multiply the known series rather than differentiating three times.', r'$e^x=1+x+\tfrac{x^2}2+\dots$ and $\sin x=x-\tfrac{x^3}6+\dots$', r'Collect every product that gives $x$, $x^2$ and $x^3$.'],
+    [r'$$\Big(1+x+\tfrac{x^2}{2}\Big)\Big(x-\tfrac{x^3}{6}\Big)=x+x^2+\Big(\tfrac12-\tfrac16\Big)x^3+\dots$$', r'So $e^x\sin x=x+x^2+\tfrac13x^3+\dots$: coefficients $1,\ 1,\ \tfrac13$.'],
+    lambda: [series(exp(x)*sin(x), x, 0, 4).removeO().coeff(x, k_) for k_ in (1, 2, 3)], viz={'type': 'graph', 'f': 'exp(x)*sin(x)', 'range': [-2, 2]}, fmt='three numbers separated by commas')
+add(37, L3, 'How good is sin θ ≈ θ?', r'A pendulum swings to $\theta=0.2$ rad. Using the first term that the approximation $\sin\theta\approx\theta$ leaves out, estimate the error $\theta-\sin\theta$.', '0.2^3/6',
+    [r'$\sin\theta=\theta-\dfrac{\theta^3}{3!}+\dfrac{\theta^5}{5!}-\dots$', r'The first neglected term is $\theta^3/6$.', r'Put $\theta=0.2$.'],
+    [r'$\theta-\sin\theta=\dfrac{\theta^3}{6}-\dfrac{\theta^5}{120}+\dots\approx\dfrac{0.2^3}{6}=0.001333$.', r'The exact value is $0.2-\sin0.2=0.001331$, so the estimate is excellent. Relative to $\sin\theta$ the error is about $0.67\%$, which is why the small-angle pendulum formula works well up to about $0.2$ rad.'],
+    lambda: Rational(2, 10)**3/6, viz={'type': 'graph', 'f': 'x-sin(x)', 'range': [-1, 1]})
+add(38, L4, 'The Jacobian of polar coordinates', r'For $x=r\cos\theta$, $y=r\sin\theta$, find the Jacobian determinant $\dfrac{\partial(x,y)}{\partial(r,\theta)}$ at $r=3$, $\theta=\pi/4$. Why does $dA=r\,dr\,d\theta$?', '3',
+    [r'$J=\begin{vmatrix}x_r & x_\theta\\ y_r & y_\theta\end{vmatrix}$.', r'$x_r=\cos\theta$, $x_\theta=-r\sin\theta$, $y_r=\sin\theta$, $y_\theta=r\cos\theta$.', r'$J=r\cos^2\theta+r\sin^2\theta$.'],
+    [r'$$J=\cos\theta\cdot r\cos\theta-(-r\sin\theta)\sin\theta=r.$$', r'At $r=3$: $J=3$, whatever $\theta$ is. A small $dr\times d\theta$ rectangle maps to a patch of area $|J|\,dr\,d\theta=r\,dr\,d\theta$, which is why $dA=r\,dr\,d\theta$.'],
+    lambda: Matrix([[cos(th), -r*sin(th)], [sin(th), r*cos(th)]]).det().subs({r: 3, th: pi/4}))
+add(39, L4, 'Change of variables in a double integral', r'Evaluate $\displaystyle\iint_R (x^2-y^2)\,dA$ over the region $R$ bounded by $x+y=0$, $x+y=1$, $x-y=0$ and $x-y=2$, using $u=x+y$, $v=x-y$.', '1/2',
+    [r'The region becomes the rectangle $0\le u\le1$, $0\le v\le2$, and $x^2-y^2=uv$.', r'Find $x,y$ in terms of $u,v$: $x=\tfrac{u+v}2$, $y=\tfrac{u-v}2$; then $\left|\dfrac{\partial(x,y)}{\partial(u,v)}\right|$.', r'The Jacobian is $-\tfrac12$, so $dA=\tfrac12\,du\,dv$.'],
+    [r'$x^2-y^2=(x+y)(x-y)=uv$ and $\left|\dfrac{\partial(x,y)}{\partial(u,v)}\right|=\left|\begin{matrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{matrix}\right|=\tfrac12$.', r'$$\iint_R(x^2-y^2)\,dA=\int_0^2\!\!\int_0^1 uv\cdot\tfrac12\,du\,dv=\tfrac12\cdot\tfrac12\cdot2=\tfrac12.$$'],
+    lambda: integrate(u*v*abs(Matrix([[Rational(1, 2), Rational(1, 2)], [Rational(1, 2), -Rational(1, 2)]]).det()), (u, 0, 1), (v, 0, 2)))
+add(40, T7, 'Work along a curved path', r'Find the work $\displaystyle\int_C\mathbf F\cdot d\mathbf r$ done by $\mathbf F=(-y,\;x)$ along the quarter circle $x^2+y^2=4$ from $(2,0)$ to $(0,2)$, anticlockwise. Is $\mathbf F$ conservative?', '2*pi',
+    [r'Parametrise: $\mathbf r(t)=(2\cos t,\;2\sin t)$, $0\le t\le\pi/2$.', r'$d\mathbf r=(-2\sin t,\;2\cos t)\,dt$ and $\mathbf F=(-2\sin t,\;2\cos t)$.', r'$\mathbf F\cdot d\mathbf r=4\,dt$.'],
+    [r'$\mathbf F\cdot\mathbf r^{\prime}(t)=4\sin^2t+4\cos^2t=4$, so $$\int_C\mathbf F\cdot d\mathbf r=\int_0^{\pi/2}4\,dt=2\pi\approx6.283.$$', r'Not conservative: $\partial Q/\partial x-\partial P/\partial y=1-(-1)=2\neq0$. Going round the full circle gives $8\pi$, not 0, so the work depends on the path.'],
+    lambda: integrate((-2*sin(t))*(-2*sin(t)) + (2*cos(t))*(2*cos(t)), (t, 0, pi/2)), viz={'type': 'field', 'P': '-y', 'Q': 'x', 'range': [-3, 3], 'circle': 2})
+add(41, T7, 'Make the field conservative', r'For which constant $a$ is $\mathbf F=(axy+1,\;x^2)$ a conservative field? For that $a$, find a potential $\varphi$ and the work done from $(0,0)$ to $(1,3)$. Enter $a$ and the work.', '2, 4',
+    [r'In the plane, $\mathbf F=(P,Q)$ is conservative when $\partial P/\partial y=\partial Q/\partial x$.', r'$\partial P/\partial y=ax$ and $\partial Q/\partial x=2x$.', r'With $a=2$, integrate $P$ in $x$: $\varphi=x^2y+x+g(y)$, then match $\varphi_y=Q$.'],
+    [r'$ax=2x$ for all $x$ gives $a=2$.', r'$\varphi=x^2y+x$ satisfies $\nabla\varphi=(2xy+1,\;x^2)$.', r'Work $=\varphi(1,3)-\varphi(0,0)=3+1=4$, along any path.'],
+    lambda: [solve(diff(s*x*y + 1, y) - diff(x**2, x), s)[0], integrate(((2*x*y + 1)*1 + x**2*3).subs({x: t, y: 3*t}), (t, 0, 1))], viz={'type': 'field', 'P': '2*x*y+1', 'Q': 'x^2', 'range': [-2, 2]}, fmt='two numbers separated by commas')
+add(42, T7, 'Curl', r'Find $\nabla\times\mathbf F$ at $(1,1,1)$ for $\mathbf F=(yz,\;xz^2,\;x^2y)$.', '-1, -1, 0',
+    [r'$\nabla\times\mathbf F=\big(\partial_yF_3-\partial_zF_2,\ \partial_zF_1-\partial_xF_3,\ \partial_xF_2-\partial_yF_1\big)$.', r'$\partial_yF_3=x^2$, $\partial_zF_2=2xz$, $\partial_zF_1=y$, $\partial_xF_3=2xy$, $\partial_xF_2=z^2$, $\partial_yF_1=z$.', r'Combine, then substitute $(1,1,1)$.'],
+    [r'$$\nabla\times\mathbf F=(x^2-2xz,\;y-2xy,\;z^2-z).$$', r'At $(1,1,1)$: $(1-2,\;1-2,\;1-1)=(-1,\;-1,\;0)$. A non-zero curl means the field is not conservative and a small paddle wheel placed there would spin.'],
+    lambda: [(diff(x**2*y, y) - diff(x*z**2, z)).subs({x: 1, y: 1, z: 1}), (diff(y*z, z) - diff(x**2*y, x)).subs({x: 1, y: 1, z: 1}), (diff(x*z**2, x) - diff(y*z, y)).subs({x: 1, y: 1, z: 1})], fmt='three numbers separated by commas')
+add(43, T6, 'Cylindrical coordinates', r'Evaluate $\displaystyle\iiint_V (x^2+y^2)\,dV$ over the solid cylinder $x^2+y^2\le4$, $0\le z\le3$. (For a uniform cylinder of density 1 this is its moment of inertia about the axis.)', '24*pi',
+    [r'In cylindrical coordinates $x^2+y^2=r^2$ and $dV=r\,dr\,d\theta\,dz$.', r'Limits: $0\le r\le2$, $0\le\theta\le2\pi$, $0\le z\le3$.', r'Integrand becomes $r^3$.'],
+    [r'$$\int_0^3\!\!\int_0^{2\pi}\!\!\int_0^2 r^2\cdot r\,dr\,d\theta\,dz=3\cdot2\pi\cdot\frac{2^4}{4}=24\pi\approx75.40.$$', r'Check with physics: mass $M=\pi\cdot4\cdot3=12\pi$ and $I=\tfrac12MR^2=\tfrac12(12\pi)(4)=24\pi$.'],
+    lambda: integrate(x**2 + y**2, (y, -sqrt(4 - x**2), sqrt(4 - x**2)), (x, -2, 2), (z, 0, 3)))
+add(44, L5, 'Gauss’s divergence theorem', r'Find the outward flux of $\mathbf F=(x,\;y,\;z)$ through the sphere $x^2+y^2+z^2=4$, using the divergence theorem. Check it directly.', '32*pi',
+    [r'Divergence theorem: $\displaystyle\oint_S\mathbf F\cdot d\mathbf S=\iiint_V\nabla\cdot\mathbf F\,dV$.', r'$\nabla\cdot\mathbf F=3$.', r'Volume of a sphere of radius 2: $\tfrac43\pi\cdot8$.'],
+    [r'$\nabla\cdot\mathbf F=1+1+1=3$, so the flux is $3\cdot\tfrac43\pi(2)^3=32\pi\approx100.5$.', r'Directly: on the sphere $\mathbf F=\mathbf r$ points outward with $|\mathbf F|=2$, so the flux is $2\times$ area $=2\cdot4\pi(2)^2=32\pi$. Same answer.'],
+    lambda: integrate((2*sin(ph)*cos(th))*(4*sin(ph)**2*cos(th)) + (2*sin(ph)*sin(th))*(4*sin(ph)**2*sin(th)) + (2*cos(ph))*(4*sin(ph)*cos(ph)), (ph, 0, pi), (th, 0, 2*pi)))
+add(45, L5, 'Stokes’ theorem', r'Use Stokes’ theorem to find $\displaystyle\oint_C\mathbf F\cdot d\mathbf r$ for $\mathbf F=(-y^3,\;x^3,\;z)$ around the circle $x^2+y^2=1$, $z=0$, anticlockwise seen from above.', '3*pi/2',
+    [r'Stokes: $\oint_C\mathbf F\cdot d\mathbf r=\iint_S(\nabla\times\mathbf F)\cdot d\mathbf S$; take $S$ as the flat unit disc, normal $\hat{\mathbf k}$.', r'Only the $z$-component of the curl matters: $\partial_xF_2-\partial_yF_1=3x^2+3y^2$.', r'In polar coordinates: $\int_0^{2\pi}\!\int_0^1 3r^2\,r\,dr\,d\theta$.'],
+    [r'$(\nabla\times\mathbf F)\cdot\hat{\mathbf k}=3x^2+3y^2=3r^2$.', r'$$\iint_{\text{disc}}3r^2\,dA=\int_0^{2\pi}\!\!\int_0^1 3r^3\,dr\,d\theta=2\pi\cdot\frac34=\frac{3\pi}{2}\approx4.712.$$'],
+    lambda: integrate((-sin(t)**3)*(-sin(t)) + (cos(t)**3)*(cos(t)), (t, 0, 2*pi)))
+
 if __name__ == '__main__':
     import sys; sys.exit(verify(P, '../src/data/mat281.json'))

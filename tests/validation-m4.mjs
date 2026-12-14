@@ -8,7 +8,7 @@ const results = [], t0 = Date.now();
 const check = (module, name, value, threshold, pass, detail = '') => { results.push({ module, name, value, threshold, pass, detail }); console.log(`${pass ? 'PASS' : 'FAIL'}  [${module}] ${name}: ${value}  (threshold ${threshold})${detail ? '  — ' + detail : ''}`); };
 
 // ---------- Formula Explorer
-{ const SIMS = ['kepler', 'pendulum', 'gauss', 'spacetime', 'projectile', 'slit', 'box', 'tunnel', 'methods', 'montecarlo', 'fourier', 'fitlab', 'uncert'], COURSES = ['phy111', 'phy112', 'mat281', 'mat256', 'mat248'];
+{ const SIMS = ['kepler', 'pendulum', 'gauss', 'spacetime', 'projectile', 'slit', 'box', 'tunnel', 'methods', 'montecarlo', 'fourier', 'fitlab', 'uncert'], COURSES = ['phy111', 'phy112', 'phy121', 'mat281', 'mat256', 'mat248'];
   const bad = [], ids = new Set(), tx = s => { try { katex.renderToString(s, { throwOnError: true }); } catch (e) { return e.message; } };
   for (const f of FORMULAS) {
     if (ids.has(f.id)) bad.push(f.id + ' duplicate'); ids.add(f.id);
@@ -19,8 +19,8 @@ const check = (module, name, value, threshold, pass, detail = '') => { results.p
     if (f.sim && !SIMS.includes(f.sim)) bad.push(f.id + ' bad sim link ' + f.sim);
     if (f.practise && !COURSES.includes(f.practise)) bad.push(f.id + ' bad practise link');
   }
-  const v1 = 68, labs = FORMULAS.filter(f => f.group === 'labs').length;
-  check('Formula Explorer', `${FORMULAS.length} formulas (${v1} from v1 + ${labs} lab formulas): unique, every formula and symbol renders, every symbol has meaning and unit, all links valid`, bad.length ? bad.slice(0, 3).join('; ') : 'all correct', 'no issues', !bad.length && FORMULAS.length === v1 + labs); }
+  const v1 = 68 + 4 /* CR-08 maths */, labs = FORMULAS.filter(f => f.group === 'labs').length;
+  check('Formula Explorer', `${FORMULAS.length} formulas (72 maths and physics + ${labs} lab formulas): unique, every formula and symbol renders, every symbol has meaning and unit, all links valid`, bad.length ? bad.slice(0, 3).join('; ') : 'all correct', 'no issues', !bad.length && FORMULAS.length === v1 + labs); }
 
 // ---------- Sky vs NASA JPL Horizons (spec section 5): 20 dates in 2027, Ahmedabad and Mumbai, topocentric apparent, airless
 { const H = JSON.parse(fs.readFileSync(new URL('./fixtures/horizons_2027.json', import.meta.url))), R = Math.PI / 180;

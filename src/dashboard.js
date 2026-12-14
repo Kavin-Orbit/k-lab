@@ -9,7 +9,7 @@ import { LEVELS as SL } from './data/slingshot-levels.js';
 import { LEVELS as PL } from './data/photon-levels.js';
 
 export const NOTE = "Kavin — a little lab for your pocket. Problems for every course, every formula you'll need, the sky above Ahmedabad, and games built on real physics. Built for you, with love. — Mom & Dad";
-const COURSES = [['PHY111', 'phy111'], ['PHY112', 'phy112'], ['MAT281', 'mat281'], ['MAT256', 'mat256'], ['MAT248', 'mat248']];
+const COURSES = [['MAT281', 'mat281'], ['PHY121', 'phy121'], ['PHY111', 'phy111'], ['PHY112', 'phy112'], ['MAT256', 'mat256'], ['MAT248', 'mat248']];
 const R2D = 180 / Math.PI;
 const tm = d => d.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' });
 const dayName = d => { const t = new Date(), a = new Date(t.getFullYear(), t.getMonth(), t.getDate()), b = new Date(d.getFullYear(), d.getMonth(), d.getDate()), n = Math.round((b - a) / 86400000); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }); };

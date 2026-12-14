@@ -1,0 +1,474 @@
+[
+ {
+  "id": "PHY121-01",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Mean and standard error",
+  "q": "Five readings of a wire’s diameter with a screw gauge are $2.31$, $2.35$, $2.29$, $2.33$ and $2.32\\ \\mathrm{mm}$. Find the mean and the standard error of the mean.",
+  "answer": "2.32, 0.01",
+  "unit": "mm",
+  "hints": [
+   "Mean $\\bar x=\\frac1n\\sum x_i$.",
+   "Standard deviation $s=\\sqrt{\\dfrac{\\sum(x_i-\\bar x)^2}{n-1}}$ (note $n-1$).",
+   "Standard error $=s/\\sqrt n$: how well you know the mean, not how much single readings scatter."
+  ],
+  "solution": [
+   "$\\bar x=11.60/5=2.32\\ \\mathrm{mm}$.",
+   "Deviations: $-0.01,\\ 0.03,\\ -0.03,\\ 0.01,\\ 0$; squares sum to $0.0020$. $s=\\sqrt{0.0020/4}=0.0224\\ \\mathrm{mm}$.",
+   "Standard error $=0.0224/\\sqrt5=0.01\\ \\mathrm{mm}$. Report $d=2.32\\pm0.01\\ \\mathrm{mm}$."
+  ],
+  "tol": 0.001,
+  "format": "two numbers separated by commas",
+  "verified": true,
+  "reference": [
+   2.32,
+   0.01
+  ]
+ },
+ {
+  "id": "PHY121-02",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Reading a vernier calliper",
+  "q": "A vernier calliper has least count $0.01\\ \\mathrm{cm}$. The main scale reads $2.4\\ \\mathrm{cm}$ and the 7th vernier division lines up with a main-scale mark. With the jaws closed, the zero of the vernier is $3$ divisions to the right of the main-scale zero (zero error $+0.03\\ \\mathrm{cm}$). What is the corrected length?",
+  "answer": "2.44",
+  "unit": "cm",
+  "hints": [
+   "Observed reading = main scale + (coinciding division × least count).",
+   "$2.4+7\\times0.01=2.47\\ \\mathrm{cm}$.",
+   "Corrected = observed − zero error (a positive zero error is subtracted)."
+  ],
+  "solution": [
+   "Observed: $2.4+7(0.01)=2.47\\ \\mathrm{cm}$.",
+   "Corrected: $2.47-(+0.03)=2.44\\ \\mathrm{cm}$. A positive zero error means the calliper reads too much, so we subtract it."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   2.44
+  ]
+ },
+ {
+  "id": "PHY121-03",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Reading a screw gauge",
+  "q": "A screw gauge has pitch $0.5\\ \\mathrm{mm}$ and $50$ divisions on the thimble. The main scale shows $3.5\\ \\mathrm{mm}$ and the thimble reads $27$. With the jaws closed, the thimble zero is $2$ divisions below the reference line (zero error $-0.02\\ \\mathrm{mm}$). What is the corrected reading?",
+  "answer": "3.79",
+  "unit": "mm",
+  "hints": [
+   "Least count = pitch ÷ number of divisions.",
+   "$0.5/50=0.01\\ \\mathrm{mm}$, so the thimble adds $27\\times0.01\\ \\mathrm{mm}$.",
+   "Corrected = observed − zero error; subtracting a negative error adds it."
+  ],
+  "solution": [
+   "Least count $=0.5/50=0.01\\ \\mathrm{mm}$. Observed $=3.5+27(0.01)=3.77\\ \\mathrm{mm}$.",
+   "Corrected $=3.77-(-0.02)=3.79\\ \\mathrm{mm}$."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   3.79
+  ]
+ },
+ {
+  "id": "PHY121-04",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Combining uncertainties: density of a cylinder",
+  "q": "A metal cylinder has mass $m=45.0\\pm0.1\\ \\mathrm g$, diameter $d=2.00\\pm0.01\\ \\mathrm{cm}$ and height $h=5.00\\pm0.02\\ \\mathrm{cm}$. Find its density $\\rho=\\dfrac{4m}{\\pi d^2h}$ and the uncertainty in $\\rho$. (Check it in the Lab’s Uncertainty calculator.)",
+  "answer": "2.865, 0.0315",
+  "unit": "g/cm³",
+  "hints": [
+   "For a product of powers, fractional uncertainties add in quadrature, each multiplied by its power.",
+   "$\\dfrac{\\sigma_\\rho}{\\rho}=\\sqrt{\\left(\\dfrac{\\sigma_m}{m}\\right)^2+\\left(2\\dfrac{\\sigma_d}{d}\\right)^2+\\left(\\dfrac{\\sigma_h}{h}\\right)^2}$.",
+   "The diameter term is doubled because $d$ is squared: it dominates here."
+  ],
+  "solution": [
+   "$\\rho=\\dfrac{4(45.0)}{\\pi(2.00)^2(5.00)}=2.865\\ \\mathrm{g/cm^3}$.",
+   "Fractional uncertainty: $\\sqrt{(0.0022)^2+(0.0100)^2+(0.0040)^2}=0.0110$.",
+   "$\\sigma_\\rho=0.0110\\times2.865=0.0315\\ \\mathrm{g/cm^3}$. Report $\\rho=2.87\\pm0.03\\ \\mathrm{g/cm^3}$. To improve it, measure the diameter more precisely."
+  ],
+  "tol": 0.001,
+  "format": "two numbers separated by commas",
+  "verified": true,
+  "reference": [
+   2.864788975654116,
+   0.03150463957832784
+  ]
+ },
+ {
+  "id": "PHY121-05",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Powers double the error",
+  "q": "A trolley of mass $m=0.500\\pm0.005\\ \\mathrm{kg}$ moves at $v=4.00\\pm0.08\\ \\mathrm{m/s}$. Find its kinetic energy $E=\\tfrac12mv^2$ and the uncertainty in $E$.",
+  "answer": "4, 0.165",
+  "unit": "J",
+  "hints": [
+   "Find the percentage uncertainty in $m$ and in $v$ first.",
+   "$m$: $1\\%$; $v$: $2\\%$. Because $v$ is squared, it contributes $2\\times2\\%=4\\%$.",
+   "Combine in quadrature: $\\sqrt{1^2+4^2}\\,\\%$."
+  ],
+  "solution": [
+   "$E=\\tfrac12(0.500)(4.00)^2=4.00\\ \\mathrm J$.",
+   "$\\dfrac{\\sigma_E}{E}=\\sqrt{(1\\%)^2+(2\\times2\\%)^2}=\\sqrt{17}\\,\\%=4.12\\%$.",
+   "$\\sigma_E=0.0412\\times4.00=0.165\\ \\mathrm J$. Report $E=4.00\\pm0.16\\ \\mathrm J$ (2 significant figures because the uncertainty starts with 1)."
+  ],
+  "tol": 0.001,
+  "format": "two numbers separated by commas",
+  "verified": true,
+  "reference": [
+   4.0,
+   0.1649242250247064
+  ]
+ },
+ {
+  "id": "PHY121-06",
+  "course": "PHY121",
+  "topic": "Errors and uncertainties",
+  "title": "Reporting a result",
+  "q": "Your calculation gives the speed of sound as $343.67\\ \\mathrm{m/s}$ with an uncertainty of $2.84\\ \\mathrm{m/s}$. Round both correctly for your report (uncertainty to 1 significant figure, or 2 if it starts with 1; value to the same decimal place).",
+  "answer": "344, 3",
+  "unit": "m/s",
+  "hints": [
+   "Round the uncertainty first.",
+   "$2.84\\to3$ (one significant figure, it does not start with 1).",
+   "Now round the value to the same place: the units digit."
+  ],
+  "solution": [
+   "Uncertainty: $2.84\\ \\mathrm{m/s}\\to3\\ \\mathrm{m/s}$.",
+   "Value to the units digit: $343.67\\to344\\ \\mathrm{m/s}$.",
+   "Report $v=344\\pm3\\ \\mathrm{m/s}$. Writing $343.67\\pm2.84$ claims a precision you do not have."
+  ],
+  "tol": 0.001,
+  "format": "two numbers separated by commas",
+  "verified": true,
+  "reference": [
+   344.0,
+   3.0
+  ]
+ },
+ {
+  "id": "PHY121-07",
+  "course": "PHY121",
+  "topic": "Parallelogram law of forces",
+  "title": "Resultant of two forces",
+  "q": "Two forces of $3.0\\ \\mathrm N$ and $4.0\\ \\mathrm N$ act at a point with an angle of $60^\\circ$ between them. Find the magnitude of the resultant.",
+  "answer": "6.083",
+  "unit": "N",
+  "hints": [
+   "Parallelogram law: $R^2=P^2+Q^2+2PQ\\cos\\theta$.",
+   "$\\cos60^\\circ=0.5$.",
+   "$R=\\sqrt{9+16+12}$."
+  ],
+  "solution": [
+   "$R=\\sqrt{3.0^2+4.0^2+2(3.0)(4.0)\\cos60^\\circ}=\\sqrt{37}=6.083\\ \\mathrm N$.",
+   "Its direction makes $\\alpha=\\tan^{-1}\\dfrac{Q\\sin\\theta}{P+Q\\cos\\theta}=34.7^\\circ$ with the $3.0\\ \\mathrm N$ force."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   6.082762530298219
+  ]
+ },
+ {
+  "id": "PHY121-08",
+  "course": "PHY121",
+  "topic": "Parallelogram law of forces",
+  "title": "Testing the law on a force table",
+  "q": "In your experiment, masses of $0.30\\ \\mathrm{kg}$ and $0.40\\ \\mathrm{kg}$ hang from strings at $90^\\circ$ to each other. A third mass of $0.49\\ \\mathrm{kg}$ hung on the opposite side balances them. By what percentage does the measured balancing force differ from the parallelogram-law prediction?",
+  "answer": "2",
+  "unit": "%",
+  "hints": [
+   "The balancing force equals the resultant of the other two (in the opposite direction).",
+   "At $90^\\circ$: $R=\\sqrt{(0.30g)^2+(0.40g)^2}=0.50g$.",
+   "% difference $=\\dfrac{|\\text{measured}-\\text{predicted}|}{\\text{predicted}}\\times100$. $g$ cancels."
+  ],
+  "solution": [
+   "Predicted: $R=g\\sqrt{0.30^2+0.40^2}=0.50g$, i.e. a $0.50\\ \\mathrm{kg}$ mass.",
+   "Difference: $\\dfrac{0.50-0.49}{0.50}\\times100=2\\%$. Compare this with your uncertainty: pulley friction and reading the angles are the usual suspects."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   2.0
+  ]
+ },
+ {
+  "id": "PHY121-09",
+  "course": "PHY121",
+  "topic": "Conservation of mechanical energy",
+  "title": "Where did the energy go?",
+  "q": "A $0.80\\ \\mathrm{kg}$ trolley is released from rest at a height of $0.50\\ \\mathrm m$ on a ramp. At the bottom its speed is measured as $2.9\\ \\mathrm{m/s}$. How much mechanical energy was lost?",
+  "answer": "0.5598",
+  "unit": "J",
+  "hints": [
+   "Energy at the top: $mgh$. Energy at the bottom: $\\tfrac12mv^2$.",
+   "$mgh=0.80(9.81)(0.50)=3.924\\ \\mathrm J$.",
+   "Loss = top − bottom."
+  ],
+  "solution": [
+   "$mgh=3.924\\ \\mathrm J$; $\\tfrac12mv^2=\\tfrac12(0.80)(2.9)^2=3.364\\ \\mathrm J$.",
+   "Loss $=0.560\\ \\mathrm J$ ($14\\%$), mostly to friction and air. If your loss is within your uncertainty, energy is conserved to your precision."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.56
+  ]
+ },
+ {
+  "id": "PHY121-10",
+  "course": "PHY121",
+  "topic": "Conservation of mechanical energy",
+  "title": "A rolling ball is slower",
+  "q": "A solid ball rolls without slipping from rest down a ramp of vertical height $0.50\\ \\mathrm m$. Predict its speed at the bottom. (For a solid sphere $I=\\tfrac25mr^2$.)",
+  "answer": "2.647",
+  "unit": "m/s",
+  "hints": [
+   "Some energy goes into spinning: $mgh=\\tfrac12mv^2+\\tfrac12I\\omega^2$ with $\\omega=v/r$.",
+   "$\\tfrac12I\\omega^2=\\tfrac15mv^2$, so $mgh=\\tfrac{7}{10}mv^2$.",
+   "$v=\\sqrt{10gh/7}$; mass and radius cancel."
+  ],
+  "solution": [
+   "$gh=\\tfrac{7}{10}v^2\\Rightarrow v=\\sqrt{\\dfrac{10(9.81)(0.50)}{7}}=2.647\\ \\mathrm{m/s}$.",
+   "A sliding block would reach $\\sqrt{2gh}=3.13\\ \\mathrm{m/s}$. Forgetting the rotation looks like a $29\\%$ energy “loss” in the lab."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   2.647100840002673
+  ]
+ },
+ {
+  "id": "PHY121-11",
+  "course": "PHY121",
+  "topic": "Measuring g without a pendulum",
+  "title": "Free fall timed with light gates",
+  "q": "A ball dropped from rest takes $0.4520\\ \\mathrm s$ to fall $1.000\\ \\mathrm m$ (timed electronically). Find $g$. With several heights, a graph of $h$ against $t^2$ in the Lab’s Fit lab gives $g$ as twice the slope.",
+  "answer": "9.789",
+  "unit": "m/s²",
+  "hints": [
+   "From rest: $h=\\tfrac12gt^2$.",
+   "$g=2h/t^2$.",
+   "$t^2=0.2043\\ \\mathrm{s^2}$."
+  ],
+  "solution": [
+   "$g=\\dfrac{2h}{t^2}=\\dfrac{2(1.000)}{(0.4520)^2}=9.789\\ \\mathrm{m/s^2}$.",
+   "Plotting $h$ against $t^2$ for several heights gives a straight line of slope $g/2$; a non-zero intercept reveals a timing delay."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   9.789333542172448
+  ]
+ },
+ {
+  "id": "PHY121-12",
+  "course": "PHY121",
+  "topic": "Measuring g without a pendulum",
+  "title": "g from a rolling ball",
+  "q": "A solid ball rolls from rest down a straight incline at $10.0^\\circ$. Its acceleration, from distance–time measurements, is $1.21\\ \\mathrm{m/s^2}$. Find $g$. (For rolling without slipping, $a=\\tfrac57g\\sin\\theta$.)",
+  "answer": "9.755",
+  "unit": "m/s²",
+  "hints": [
+   "Rearrange $a=\\tfrac57g\\sin\\theta$ for $g$.",
+   "$g=\\dfrac{7a}{5\\sin\\theta}$.",
+   "$\\sin10^\\circ=0.1736$."
+  ],
+  "solution": [
+   "$g=\\dfrac{7(1.21)}{5\\sin10.0^\\circ}=\\dfrac{8.47}{0.8682}=9.755\\ \\mathrm{m/s^2}$.",
+   "Using $a=g\\sin\\theta$ (forgetting rotation) would give $6.97\\ \\mathrm{m/s^2}$, a large error."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   9.755357198445315
+  ]
+ },
+ {
+  "id": "PHY121-13",
+  "course": "PHY121",
+  "topic": "Measuring g without a pendulum",
+  "title": "Atwood machine",
+  "q": "Masses of $0.210\\ \\mathrm{kg}$ and $0.190\\ \\mathrm{kg}$ hang over a light, frictionless pulley. The system accelerates at $0.490\\ \\mathrm{m/s^2}$. Find $g$.",
+  "answer": "9.8",
+  "unit": "m/s²",
+  "hints": [
+   "Treat both masses together: the net force is the weight difference.",
+   "$a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$.",
+   "$g=a\\dfrac{m_1+m_2}{m_1-m_2}$."
+  ],
+  "solution": [
+   "$g=0.490\\times\\dfrac{0.400}{0.020}=9.80\\ \\mathrm{m/s^2}$.",
+   "Small mass differences give small accelerations that are easy to time, which is the point of the method. Pulley friction makes $g$ come out low."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   9.8
+  ]
+ },
+ {
+  "id": "PHY121-14",
+  "course": "PHY121",
+  "topic": "Conservation of angular momentum",
+  "title": "Dropping a ring on a turntable",
+  "q": "A turntable with moment of inertia $0.0200\\ \\mathrm{kg\\,m^2}$ spins freely at $6.00\\ \\mathrm{rad/s}$. A ring with moment of inertia $0.0100\\ \\mathrm{kg\\,m^2}$ is dropped gently onto it, centred on the axis. Find the new angular speed.",
+  "answer": "4",
+  "unit": "rad/s",
+  "hints": [
+   "No external torque about the axis, so $L=I\\omega$ is conserved.",
+   "$I_1\\omega_1=(I_1+I_2)\\omega_2$.",
+   "$\\omega_2=\\dfrac{0.0200\\times6.00}{0.0300}$."
+  ],
+  "solution": [
+   "$\\omega_2=\\dfrac{I_1\\omega_1}{I_1+I_2}=\\dfrac{0.120}{0.0300}=4.00\\ \\mathrm{rad/s}$."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   4.0
+  ]
+ },
+ {
+  "id": "PHY121-15",
+  "course": "PHY121",
+  "topic": "Conservation of angular momentum",
+  "title": "Energy is not conserved here",
+  "q": "For the turntable and ring above ($0.0200\\ \\mathrm{kg\\,m^2}$ at $6.00\\ \\mathrm{rad/s}$, then $0.0300\\ \\mathrm{kg\\,m^2}$ at $4.00\\ \\mathrm{rad/s}$), how much rotational kinetic energy is lost?",
+  "answer": "0.12",
+  "unit": "J",
+  "hints": [
+   "$E=\\tfrac12I\\omega^2$ before and after.",
+   "Before: $\\tfrac12(0.0200)(36)$. After: $\\tfrac12(0.0300)(16)$.",
+   "The ring slips before it grips: friction turns energy into heat."
+  ],
+  "solution": [
+   "Before: $0.360\\ \\mathrm J$; after: $0.240\\ \\mathrm J$. Lost: $0.120\\ \\mathrm J$ (one third).",
+   "Angular momentum is conserved but kinetic energy is not, just like a perfectly inelastic collision."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.12
+  ]
+ },
+ {
+  "id": "PHY121-16",
+  "course": "PHY121",
+  "topic": "Moment of inertia",
+  "title": "Flywheel method",
+  "q": "A $0.100\\ \\mathrm{kg}$ mass hangs from a string wound round a flywheel axle of radius $0.0200\\ \\mathrm m$. Released from rest, it falls $1.00\\ \\mathrm m$ in $4.00\\ \\mathrm s$. Ignoring friction, find the flywheel’s moment of inertia.",
+  "answer": "3.099e-3",
+  "unit": "kg·m²",
+  "hints": [
+   "Find the acceleration from $h=\\tfrac12at^2$.",
+   "Tension $T=m(g-a)$; torque $Tr=I\\alpha$ with $\\alpha=a/r$.",
+   "Combine: $I=mr^2\\left(\\dfrac{gt^2}{2h}-1\\right)$."
+  ],
+  "solution": [
+   "$a=2h/t^2=0.125\\ \\mathrm{m/s^2}$; $T=0.100(9.81-0.125)=0.9685\\ \\mathrm N$.",
+   "$I=\\dfrac{Tr}{a/r}=\\dfrac{0.9685(0.0200)^2}{0.125}=3.099\\times10^{-3}\\ \\mathrm{kg\\,m^2}$.",
+   "In practice, measure the friction by letting the flywheel run down after the mass detaches."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.0030992
+  ]
+ },
+ {
+  "id": "PHY121-17",
+  "course": "PHY121",
+  "topic": "Moment of inertia",
+  "title": "Moment of inertia from rolling",
+  "q": "A cylinder of mass $0.50\\ \\mathrm{kg}$ and radius $0.040\\ \\mathrm m$ rolls from rest down a ramp of height $0.30\\ \\mathrm m$ and reaches $1.98\\ \\mathrm{m/s}$. Find its moment of inertia and compare with $\\tfrac12mr^2$ for a solid cylinder.",
+  "answer": "4.011e-4",
+  "unit": "kg·m²",
+  "hints": [
+   "$mgh=\\tfrac12mv^2+\\tfrac12I(v/r)^2$.",
+   "Solve for $I$: $I=mr^2\\left(\\dfrac{2gh}{v^2}-1\\right)$.",
+   "$2gh=5.886\\ \\mathrm{m^2/s^2}$ and $v^2=3.920\\ \\mathrm{m^2/s^2}$."
+  ],
+  "solution": [
+   "$I=0.50(0.040)^2\\left(\\dfrac{5.886}{3.920}-1\\right)=8.0\\times10^{-4}(0.5014)=4.011\\times10^{-4}\\ \\mathrm{kg\\,m^2}$.",
+   "$\\tfrac12mr^2=4.00\\times10^{-4}\\ \\mathrm{kg\\,m^2}$: agreement to $0.3\\%$, so it behaves as a uniform solid cylinder."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.00040110192837465564
+  ]
+ },
+ {
+  "id": "PHY121-18",
+  "course": "PHY121",
+  "topic": "Moment of inertia",
+  "title": "Parallel-axis theorem",
+  "q": "A uniform disc of mass $0.40\\ \\mathrm{kg}$ and radius $0.10\\ \\mathrm m$ is made to rotate about an axis through a point on its rim, perpendicular to the disc. Find its moment of inertia about that axis.",
+  "answer": "0.006",
+  "unit": "kg·m²",
+  "hints": [
+   "About its centre: $I_{cm}=\\tfrac12MR^2$.",
+   "Parallel-axis theorem: $I=I_{cm}+Md^2$.",
+   "Here $d=R$."
+  ],
+  "solution": [
+   "$I=\\tfrac12MR^2+MR^2=\\tfrac32(0.40)(0.10)^2=6.0\\times10^{-3}\\ \\mathrm{kg\\,m^2}$.",
+   "The same method works for irregular objects: find $I$ about a convenient axis, then shift it with $Md^2$."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.006
+  ]
+ },
+ {
+  "id": "PHY121-19",
+  "course": "PHY121",
+  "topic": "Coefficient of viscosity",
+  "title": "Falling-ball (Stokes) method",
+  "q": "A steel ball of radius $1.00\\ \\mathrm{mm}$ (density $7800\\ \\mathrm{kg/m^3}$) falls through an oil of density $1260\\ \\mathrm{kg/m^3}$ and reaches a terminal velocity of $0.0140\\ \\mathrm{m/s}$. Find the coefficient of viscosity of the oil.",
+  "answer": "1.018",
+  "unit": "Pa·s",
+  "hints": [
+   "At terminal velocity: weight = buoyancy + Stokes drag $6\\pi\\eta rv$.",
+   "$\\tfrac43\\pi r^3(\\rho_s-\\rho_f)g=6\\pi\\eta rv$.",
+   "$\\eta=\\dfrac{2r^2(\\rho_s-\\rho_f)g}{9v}$."
+  ],
+  "solution": [
+   "$\\eta=\\dfrac{2(1.00\\times10^{-3})^2(7800-1260)(9.81)}{9(0.0140)}=\\dfrac{0.1283}{0.126}=1.018\\ \\mathrm{Pa\\,s}$.",
+   "Time the ball only after it has reached a steady speed, and keep it away from the walls of the tube."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   1.0183714285714285
+  ]
+ },
+ {
+  "id": "PHY121-20",
+  "course": "PHY121",
+  "topic": "Coefficient of viscosity",
+  "title": "Flow through a narrow tube (Poiseuille)",
+  "q": "Water flows through a capillary tube of radius $0.50\\ \\mathrm{mm}$ and length $0.200\\ \\mathrm m$ under a pressure difference of $1000\\ \\mathrm{Pa}$. The measured flow rate is $1.23\\times10^{-7}\\ \\mathrm{m^3/s}$. Find the viscosity of water.",
+  "answer": "9.977e-4",
+  "unit": "Pa·s",
+  "hints": [
+   "Poiseuille: $Q=\\dfrac{\\pi\\,\\Delta p\\,r^4}{8\\eta L}$.",
+   "Rearrange: $\\eta=\\dfrac{\\pi\\,\\Delta p\\,r^4}{8QL}$.",
+   "$r^4=(5.0\\times10^{-4})^4=6.25\\times10^{-14}\\ \\mathrm{m^4}$."
+  ],
+  "solution": [
+   "$\\eta=\\dfrac{\\pi(1000)(6.25\\times10^{-14})}{8(1.23\\times10^{-7})(0.200)}=9.977\\times10^{-4}\\ \\mathrm{Pa\\,s}$, close to the textbook $1.0\\times10^{-3}\\ \\mathrm{Pa\\,s}$ at $20^\\circ\\mathrm C$.",
+   "Because $r$ enters as $r^4$, a $1\\%$ error in the radius gives a $4\\%$ error in $\\eta$."
+  ],
+  "tol": 0.001,
+  "verified": true,
+  "reference": [
+   0.0009977110815516366
+  ]
+ }
+]

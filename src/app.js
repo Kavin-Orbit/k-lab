@@ -67,7 +67,7 @@ const VIEWS = {
       <div class="row" style="margin-top:14px"><a class="btn" href="#/">Go to Home</a></div>`; },
   home: async root => { const D = await import('./dashboard.js'); D.render(root, { VERSION, SIMNAME, cardsHTML: `<div class="h2">EXPLORE</div><div class="explore">${[
       ['#/lab', 'lab', 'Lab', '13 simulations · orbits, chaos, fields, light, quantum, lab tools'],
-      ['#/study', 'study', 'Study', '5 courses · 170 problems · 70 formulas · maths tools'],
+      ['#/study', 'study', 'Study', '6 courses · 205 problems · 78 formulas · maths tools'],
       ['#/play', 'play', 'Play', 'Slingshot and Photon · 25 levels'],
       ['#/sky', 'sky', 'Sky', 'Tonight’s sky · planets · ISS passes'],
       ['#/notebook', 'book', 'Notebook', 'Notes · saved experiments · Compare · Insights'],

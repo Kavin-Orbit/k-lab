@@ -1,4 +1,4 @@
-// STUDY: Mathematics Studio (MAT281, MAT256, MAT248), physics problem sets, and the Studio tools.
+// STUDY: Mathematics Studio (MAT281/MAT283, MAT256, MAT248), physics problem sets (PHY111, PHY112, PHY121), and the Studio tools.
 import { $, esc, tex, toast } from './ui/util.js';
 import { parse, evaluate } from './engine/expr.js';
 import { checkAnswer } from './engine/answers.js';
@@ -7,7 +7,8 @@ import * as store from './store.js';
 import * as V from './ui/viz.js';
 
 export const COURSES = [
-  { id: 'mat281', code: 'MAT281', name: 'Multivariable Calculus', meta: '30 problems · surfaces, gradients, integrals', kind: 'maths' },
+  { id: 'mat281', code: 'MAT281 / MAT283', name: 'Calculus and Multivariable Calculus', meta: '45 problems · limits, series, gradients, integrals, Gauss and Stokes', kind: 'maths' },
+  { id: 'phy121', code: 'PHY121', name: 'Laboratory Physics: Mechanics', meta: '20 problems · errors, forces, energy, g, rotation, viscosity', kind: 'physics' },
   { id: 'mat256', code: 'MAT256', name: 'Differential Equations', meta: '30 problems · slope fields, oscillators, systems', kind: 'maths' },
   { id: 'mat248', code: 'MAT248', name: 'Applied Linear Algebra', meta: '30 problems · matrices, eigenvalues, linear maps', kind: 'maths' },
   { id: 'phy111', code: 'PHY111', name: 'Mechanics and Relativity', meta: '40 problems · kinematics to special relativity', kind: 'physics' },
@@ -17,7 +18,7 @@ const TOOLS = [
   { id: 'surface', name: '3D surfaces', meta: 'z = f(x, y) · contour map · gradient' },
   { id: 'matrix', name: 'Matrix visualiser', meta: '2×2 transformations · determinant · eigenvectors' },
   { id: 'ode', name: 'Slope fields', meta: 'y′ = F(x, y) · tap to draw solutions' }];
-const CONSTS = { phy111: 'Unless given: $g=9.81\\ \\mathrm{m/s^2}$, $G=6.674\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$, $c=2.998\\times10^8\\ \\mathrm{m/s}$. Ignore air resistance.',
+const CONSTS = { phy121: 'Unless given: $g=9.81\\ \\mathrm{m/s^2}$. Try the same calculation with your own readings in the Lab’s Uncertainty calculator and Fit lab.', phy111: 'Unless given: $g=9.81\\ \\mathrm{m/s^2}$, $G=6.674\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$, $c=2.998\\times10^8\\ \\mathrm{m/s}$. Ignore air resistance.',
   phy112: 'Unless given: $\\varepsilon_0=8.854\\times10^{-12}\\ \\mathrm{F/m}$ ($k=8.988\\times10^9$), $\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{T\\,m/A}$, $e=1.602\\times10^{-19}\\ \\mathrm C$, $m_e=9.109\\times10^{-31}\\ \\mathrm{kg}$, $m_p=1.673\\times10^{-27}\\ \\mathrm{kg}$.' };
 const cache = {};
 async function load(course) { if (!cache[course]) { const r = await fetch(`src/data/${course}.json`); if (!r.ok) throw new Error('Could not load problems'); cache[course] = await r.json(); } return cache[course]; }
@@ -40,7 +41,7 @@ async function home(root) {
   const P = await prog(); const n = c => Object.values(P).filter(p => p.solved && p.id.toLowerCase().startsWith(c)).length;
   root.innerHTML = `<div class="top"><div><div class="code">STUDY</div><h1 class="h1">Mathematics Studio & problem sets</h1></div></div>
     <p class="lead">Every answer has been checked independently by computer algebra. Hints come in three levels, and every problem has a full worked solution.</p>
-    <a class="panel row" href="#/study/formulas" style="text-decoration:none;color:inherit;justify-content:space-between;margin-bottom:6px"><div><div class="code">FORMULA EXPLORER</div><div style="font:500 16px var(--sans);margin-top:4px">70 formulas by course · every symbol explained · linked to the Lab</div></div><div class="code" style="color:var(--blue)">OPEN →</div></a>
+    <a class="panel row" href="#/study/formulas" style="text-decoration:none;color:inherit;justify-content:space-between;margin-bottom:6px"><div><div class="code">FORMULA EXPLORER</div><div style="font:500 16px var(--sans);margin-top:4px">78 formulas by course · every symbol explained · linked to the Lab</div></div><div class="code" style="color:var(--blue)">OPEN →</div></a>
     <div class="h2">COURSES</div><div class="cards">${COURSES.map(c => `<a class="card" ${c.soon ? 'aria-disabled="true" style="opacity:.55;pointer-events:none"' : `href="#/study/${c.id}"`}><div class="code">${c.code}</div><div class="t" style="margin-top:6px">${c.name}</div><div class="m">${c.soon ? '' : c.meta}</div>${c.soon ? '' : `<div class="m" style="color:var(--green);margin-top:6px">${n(c.id)} solved</div>`}</a>`).join('')}</div>
     <div class="h2">MATHEMATICS STUDIO TOOLS</div><div class="cards">${TOOLS.map(t => `<a class="card" href="#/study/tool/${t.id}"><div class="t">${t.name}</div><div class="m">${t.meta}</div></a>`).join('')}</div>`;
 }

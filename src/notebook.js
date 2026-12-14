@@ -194,7 +194,7 @@ async function compare(root, a, b) {
 async function insightsView(root) {
   root.innerHTML = tabs('insights') + '<p class="muted">Working it out…</p>';
   const problems = {};
-  for (const c of ['phy111', 'phy112', 'mat281', 'mat256', 'mat248']) { try { const r = await fetch(`src/data/${c}.json`); if (r.ok) for (const p of await r.json()) problems[p.id] = { course: p.course, topic: p.topic, title: p.title }; } catch (e) { } }
+  for (const c of ['phy111', 'phy112', 'phy121', 'mat281', 'mat256', 'mat248']) { try { const r = await fetch(`src/data/${c}.json`); if (r.ok) for (const p of await r.json()) problems[p.id] = { course: p.course, topic: p.topic, title: p.title }; } catch (e) { } }
   const [progress, experiments, notes] = await Promise.all(['progress', 'experiments', 'notes'].map(s => store.all(s).catch(() => [])));
   const I = insights({ progress, problems, experiments, notes, simNames: NAMES }), T = I.totals;
   const stat = (k, v) => `<div class="ro"><div class="k">${k}</div><div class="v">${v}</div></div>`;

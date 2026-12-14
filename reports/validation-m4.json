@@ -1,9 +1,9 @@
 {
- "date": "2026-12-14T05:29:20.616Z",
+ "date": "2026-12-14T06:34:00.281Z",
  "results": [
   {
    "module": "Formula Explorer",
-   "name": "70 formulas (68 from v1 + 2 lab formulas): unique, every formula and symbol renders, every symbol has meaning and unit, all links valid",
+   "name": "78 formulas (72 maths and physics + 6 lab formulas): unique, every formula and symbol renders, every symbol has meaning and unit, all links valid",
    "value": "all correct",
    "threshold": "no issues",
    "pass": true,

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T05:29:20.318Z",
+ "date": "2026-12-14T06:33:59.944Z",
  "results": [
   {
    "module": "Integration",
@@ -203,9 +203,9 @@
   },
   {
    "module": "Problems",
-   "name": "MAT281: 30 problems — SymPy-verified answers accepted by the app, wrong answers rejected, 3 hints + solution each, pictures valid",
+   "name": "MAT281: 45 problems — SymPy-verified answers accepted by the app, wrong answers rejected, 3 hints + solution each, pictures valid",
    "value": "all correct",
-   "threshold": "30 problems, no issues",
+   "threshold": "45 problems, no issues",
    "pass": true,
    "detail": ""
   },
@@ -238,6 +238,14 @@
    "name": "PHY112: 40 problems — SymPy-verified answers and units accepted by the app, wrong answers rejected, 3 hints + solution each, pictures valid",
    "value": "all correct",
    "threshold": "40 problems, no issues",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "module": "Problems",
+   "name": "PHY121: 20 problems — SymPy-verified answers and units accepted by the app, wrong answers rejected, 3 hints + solution each, pictures valid",
+   "value": "all correct",
+   "threshold": "20 problems, no issues",
    "pass": true,
    "detail": ""
   },

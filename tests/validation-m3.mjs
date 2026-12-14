@@ -70,7 +70,8 @@ for (const wv of ['square', 'triangle', 'sawtooth']) {
   check('Uncertainty', 'Significant-figure rounding (1 s.f., or 2 when the first digit is 1): 5 worked cases', bad.length ? bad.map(r => roundMeasurement(r[0], r[1]).text).join('; ') : 'all correct', 'exact', !bad.length); }
 
 // ---------- Problem banks (answers verified by SymPy when generated; here: the app's own checker accepts them, and structure is complete)
-for (const c of ['mat281', 'mat256', 'mat248', 'phy111', 'phy112']) {
+const WANT = { mat281: 45, mat256: 30, mat248: 30, phy111: 40, phy112: 40, phy121: 20 };
+for (const c of ['mat281', 'mat256', 'mat248', 'phy111', 'phy112', 'phy121']) {
   const L = JSON.parse(fs.readFileSync(new URL(`../src/data/${c}.json`, import.meta.url))), issues = [];
   for (const p of L) {
     if (!p.verified) issues.push(p.id + ' not verified by SymPy');
@@ -81,7 +82,7 @@ for (const c of ['mat281', 'mat256', 'mat248', 'phy111', 'phy112']) {
     if (p.viz) { try { const v = p.viz, pts = [[0.3, 0.7], [1.1, -0.4]]; if (v.f && v.type !== 'graph') pts.forEach(q => compileFn(v.f, ['x', 'y'])(...q)); if (v.type === 'graph') compileFn(v.f, ['x'])(0.5); if (v.F) compileFn(v.F, ['x', 'y'])(0.5, 0.5); if (v.sol) compileFn(v.sol, ['x'])(0.5); if (v.P) { compileFn(v.P, ['x', 'y']); compileFn(v.Q, ['x', 'y']); } } catch (e) { issues.push(p.id + ' picture formula: ' + e.message); } }
   }
   const ids = new Set(L.map(p => p.id));
-  const want = c.startsWith('phy') ? 40 : 30; if (c.startsWith('phy') && L.some(p => p.unit === undefined)) issues.push('missing unit');
+  const want = WANT[c]; if (c.startsWith('phy') && L.some(p => p.unit === undefined)) issues.push('missing unit');
   check('Problems', `${c.toUpperCase()}: ${L.length} problems — SymPy-verified answers${c.startsWith('phy') ? ' and units' : ''} accepted by the app, wrong answers rejected, 3 hints + solution each, pictures valid`, issues.length ? issues.slice(0, 4).join('; ') : 'all correct', `${want} problems, no issues`, !issues.length && L.length === want && ids.size === want);
 }
 { const t = [['2*sqrt(5)', [4.47213595]], ['4.472', [4.47213595]], ['4.5', [4.47213595]], ['e^2-e', [4.67077427]], ['1/2, -1/2, 1', [0.5, -0.5, 1]], ['pi', [3.14159265]], ['0', [0]], ['0.004', [0]], ['2.31e-8', [2.307e-8]], ['3e-8', [2.307e-8]], ['2e-7', [2e-7]], ['1e-7', [2e-7]]];

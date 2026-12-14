@@ -88,7 +88,7 @@ export const GUIDE = {
     how: ['Pick a course to see its problems by topic.', 'Formula Explorer: every formula with its symbols explained.', 'Studio tools: plotter, 3D surfaces, matrix visualiser and slope fields.'],
     nums: ['“N solved” on each course counts problems solved without revealing the solution.'],
     try: 'Do the first two problems of PHY111 and see the progress update.' },
-  formulas: { title: 'Formula Explorer', what: '70 formulas from your courses, each with every symbol explained and its unit.',
+  formulas: { title: 'Formula Explorer', what: '78 formulas from your courses, each with every symbol explained and its unit.',
     how: ['Search by name or idea (for example “orbit” or “capacitor”), or filter by course.', 'Open a card to see the symbol table and when the formula applies.', 'Enlarge, open the matching simulation, practise a problem, or ask the tutor.'],
     nums: ['“When it applies” states the assumptions. A formula used outside them gives wrong answers.'],
     try: 'Search “energy” and compare where each energy formula applies.' },
