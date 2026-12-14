@@ -1,20 +1,24 @@
 name: Daily sky data
 on:
   schedule:
-    - cron: '35 0 * * *'     # 06:05 IST every day
+    - cron: '35 0 * * *'     # 06:05 IST every day: ISS orbit, NASA picture, physics news
+    - cron: '35 12 * * *'    # 18:05 IST every day: same again (CR-09: news twice a day)
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Fetch ISS orbit data and NASA picture
         env:
           NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
         run: python3 tools/fetch_sky_data.py
+      - name: Fetch physics news (Physics today)
+        continue-on-error: true
+        run: python3 tools/fetch_news.py
       - name: Save changes
         run: |
           git config user.name "K-Lab bot"
