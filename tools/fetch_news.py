@@ -14,13 +14,13 @@ SOURCES = [
     ('esa', 'ESA', 'https://www.esa.int/rssfeed/Our_Activities/Space_Science', None),
     ('nasa', 'NASA', 'https://www.nasa.gov/feed/', 'science'),
     ('sciencedaily', 'ScienceDaily', 'https://www.sciencedaily.com/rss/matter_energy/physics.xml', None),
-    ('physorg', 'Phys.org', 'https://phys.org/rss-feed/physics-news/', None),
+    ('physorg', 'Phys.org', 'https://phys.org/rss-feed/physics-news/', 'science'),   # this feed also carries some non-physics stories
     ('aps', 'APS Physics', 'https://feeds.aps.org/rss/recent/physics.xml', None),
     ('quanta', 'Quanta Magazine', 'https://www.quantamagazine.org/physics/feed/', None),
     ('cern', 'CERN', 'https://home.cern/api/news/news/feed.rss', 'science'),
     ('pib', 'Government of India', 'https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3', 'india'),
 ]
-DAYS, TOTAL, PER_SOURCE, SUMMARY = 7, 15, 4, 220
+DAYS, TOTAL, PER_SOURCE, SUMMARY = 7, int(os.environ.get('NEWS_TOTAL', 15)), int(os.environ.get('NEWS_PER_SOURCE', 4)), 220
 UA = {'User-Agent': 'K-Lab physics news (GitHub Actions; personal study app)', 'Accept': 'application/rss+xml, application/xml, text/xml, */*'}
 
 def W(*words): return re.compile(r'\b(' + '|'.join(words) + r')', re.I)
@@ -124,6 +124,7 @@ def main():
             title, link = clean(title), safe(link)
             if not title or not link: continue
             if sid == 'nasa' and title.upper().startswith('APOD'): continue          # the picture of the day has its own card
+            if sid == 'nasa' and re.search(r'/(aeronautics-stem|learning-resources)/', link): continue   # reference pages, not news
             text = title + ' ' + clean(summ)
             if filt == 'science' and not SCIENCE.search(text): continue
             if filt == 'india' and not INDIA.search(text): continue

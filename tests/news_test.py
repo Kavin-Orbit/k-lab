@@ -6,10 +6,11 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE);
 sys.path.insert(0, os.path.join(ROOT, 'tools')); import fetch_news as F
 results = []
 def check(name, value, threshold, ok): results.append({'module': 'Physics today', 'name': name, 'value': str(value), 'threshold': threshold, 'pass': bool(ok)}); print(('PASS' if ok else 'FAIL'), name, '·', value)
-def run(fixtures, now='2026-12-14T00:35:00Z', seed=None):
+def run(fixtures, now='2026-12-14T00:35:00Z', seed=None, total=None):
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data'))
     if seed: json.dump(seed, open(os.path.join(d, 'data', 'news.json'), 'w'))
     env = dict(os.environ, NEWS_FIXTURES=fixtures, NEWS_NOW=now)
+    if total: env['NEWS_TOTAL'] = str(total); env['NEWS_PER_SOURCE'] = str(total)
     out = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'fetch_news.py')], cwd=d, env=env, capture_output=True, text=True)
     p = os.path.join(d, 'data', 'news.json'); return (json.load(open(p)) if os.path.exists(p) else None), out.stdout + out.stderr, d
 
@@ -17,6 +18,7 @@ N, log, _ = run(FX); I = N['items']; T = {i['title']: i for i in I}
 check('All eight source formats read (RSS 2.0, RDF with dc:date, undated government feed, CDATA, Atom)', ', '.join(f"{s['source']} {s['kept']}" for s in N['sources']), 'every source ok', all(s['ok'] for s in N['sources']))
 check('Only the last 7 days are kept', 'old ESA story dropped' if 'An old story from last month' not in T else 'kept', 'dropped', 'An old story from last month' not in T)
 check('NASA picture-of-the-day entries are skipped (they have their own card)', [t for t in T if t.startswith('APOD')] or 'none', 'none', not any(t.startswith('APOD') for t in T))
+check('Not news: a non-physics Phys.org story and NASA reference pages are left out (found in the first real run)', [t for t in T if 'drones' in t or 'Free Fall' in t] or 'left out', 'left out', not any('drones' in t or 'Free Fall' in t for t in T))
 check('Unsafe links (javascript:) are rejected', 'rejected' if 'Bad link story' not in T else 'kept', 'rejected', 'Bad link story' not in T and all(i['link'].startswith(('https://', 'http://')) for i in I))
 check('CERN community news filtered out, physics kept', [t for t in T if 'CERN' in [x['source'] for x in I if x['title'] == t][0:1] or 'Higgs' in t][:2], 'relay race out, di-Higgs in', "This year's memorable relay race" not in T and 'ATLAS dives deeper into di-Higgs' in T)
 gov = [i for i in I if i['source'] == 'Government of India']
@@ -30,10 +32,13 @@ exp = {'Arrival: BepiColombo becomes first two-spacecraft mission at Mercury': (
        'A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature': ('quantum', '#/study/formulas'), 'Modeling Fluctuations in Electric Power Grids': ('em', '#/study/phy112'),
        'Glass fibre hides a magneto-optic effect': (None, '#/play/photon'), 'Droplets bounce on vibrating oil': ('mechanics', '#/study/phy121'),
        'New plastic uses atomic chaos to block heat without sacrificing strength': (None, '#/lab/pendulum'), 'Webb Spots Water Ice Around a Young Star': ('space', '#/lab/kepler')}
-wrong = [f"{t[:30]}: {T[t]['topic']} {T[t]['klab'] and T[t]['klab']['href']}" for t, (tp, href) in exp.items() if t not in T or (tp and T[t]['topic'] != tp) or not T[t]['klab'] or T[t]['klab']['href'] != href]
+TA = {i['title']: i for i in run(FX, total=100)[0]['items']}   # tagging checked on every story, before the 15-story limit
+T, T0 = TA, T
+wrong = [f"{t[:30]}: " + (f"{T[t]['topic']} {T[t]['klab'] and T[t]['klab']['href']}" if t in T else "missing") for t, (tp, href) in exp.items() if t not in T or (tp and T[t]['topic'] != tp) or not T[t]['klab'] or T[t]['klab']['href'] != href]
 check('Topics and K-Lab links for 8 sample stories (e.g. BepiColombo → Space + Slingshot, power grids → Electromagnetism + PHY112)', wrong or 'all as expected', 'all as expected', not wrong)
 LINKS = {'#/play/slingshot', '#/play/photon', '#/sky', '#/study/formulas', '#/study/phy111', '#/study/phy112', '#/study/phy121'} | {'#/lab/' + s for s in ('kepler', 'pendulum', 'spacetime', 'tunnel', 'slit', 'gauss', 'projectile', 'montecarlo', 'box')}
 used = {r[1] for r in F.KLAB} | {v[0] for v in F.DEFAULT.values()}
+T = T0
 check('Every K-Lab link the news can use is a real screen of the app', sorted(used - LINKS) or 'all valid', 'all valid', used <= LINKS)
 # one source broken and one missing: the rest carry on
 d2 = tempfile.mkdtemp(); [shutil.copy(os.path.join(FX, f), d2) for f in os.listdir(FX)]; shutil.copy(os.path.join(FX, 'broken.xml'), os.path.join(d2, 'cern.xml')); os.remove(os.path.join(d2, 'esa.xml'))

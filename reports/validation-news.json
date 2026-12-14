@@ -3,7 +3,7 @@
   {
    "module": "Physics today",
    "name": "All eight source formats read (RSS 2.0, RDF with dc:date, undated government feed, CDATA, Atom)",
-   "value": "ESA 2, NASA 1, ScienceDaily 5, Phys.org 2, APS Physics 5, Quanta Magazine 1, CERN 1, Government of India 1",
+   "value": "ESA 2, NASA 1, ScienceDaily 5, Phys.org 1, APS Physics 5, Quanta Magazine 1, CERN 1, Government of India 1",
    "threshold": "every source ok",
    "pass": true
   },
@@ -19,6 +19,13 @@
    "name": "NASA picture-of-the-day entries are skipped (they have their own card)",
    "value": "none",
    "threshold": "none",
+   "pass": true
+  },
+  {
+   "module": "Physics today",
+   "name": "Not news: a non-physics Phys.org story and NASA reference pages are left out (found in the first real run)",
+   "value": "left out",
+   "threshold": "left out",
    "pass": true
   },
   {
