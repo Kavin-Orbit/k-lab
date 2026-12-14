@@ -31,7 +31,7 @@ const check = (module, name, value, threshold, pass, detail = '') => { results.p
     check('Sky', `${b}: largest error vs JPL Horizons over ${n} positions — RA/Dec of date, and azimuth/altitude`, `${wr.toFixed(4)}°, ${wa.toFixed(4)}°`, '< 0.1° each', wr < 0.1 && wa < 0.1, b === 'Moon' ? 'topocentric: includes about 1° of lunar parallax' : ''); } }
 
 // ---------- ISS passes vs Skyfield (spec section 5 with change CR-04): same orbit data, both sites, 10 days
-{ const ref = JSON.parse(fs.readFileSync(new URL('./fixtures/iss_skyfield.json', import.meta.url))), sat = parseTLE(ref.tle.join('\n'));
+{ const ref = JSON.parse(fs.readFileSync(new URL('./fixtures/' + (process.env.ISSREF || 'iss_skyfield.json'), import.meta.url))), sat = parseTLE(ref.tle.join('\n'));
   for (const s of Object.keys(SITES)) {
     const start = new Date(ref.days[0]), end = new Date(start.getTime() + 10 * 86400000), mine = passes(sat, SITES[s], start, end, ref.minEl);
     let worstT = 0, worstE = 0, matched = 0; const R = ref.passes[s];
@@ -41,7 +41,8 @@ const check = (module, name, value, threshold, pass, detail = '') => { results.p
   }
   const ep = sat.epoch, st = [1, 5, 20].map(d => dataAge(ep, new Date(ep.getTime() + d * 86400000)).status).join(', ');
   check('ISS', 'Orbit-data age warning at 1, 5 and 20 days (spec 3.2: amber after 3 days, hidden after 14)', st, 'fresh, stale, expired', st === 'fresh, stale, expired');
-  let bad = false; try { parseTLE(ref.tle.join('\n').replace('9994', '9995')); } catch { bad = true; }
+  const L1 = ref.tle[1], k = 20, dg = L1[k], L1bad = L1.slice(0, k) + String((+dg + 1) % 10) + L1.slice(k + 1);   // change one digit of the epoch, whatever the orbit data
+  let bad = false; try { parseTLE([ref.tle[0], L1bad, ref.tle[2]].join('\n')); } catch { bad = true; }
   check('ISS', 'Corrupted orbit data (one digit changed) is rejected by the checksum', bad ? 'rejected' : 'accepted', 'rejected', bad); }
 
 // ---------- Lab Notebook: export, calculator, compare, insights ----------

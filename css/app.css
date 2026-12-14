@@ -260,3 +260,5 @@ body.sky-dark canvas{background:transparent}
 .mk{min-width:40px;height:38px;padding:0 8px;border-radius:8px;background:var(--s2);color:var(--tx);font:500 15px var(--sans);border:1px solid var(--line)}
 .mk:hover{border-color:var(--blue)} .mkw{font-size:13px}
 #skyStage .iconbtn{font-size:20px;color:var(--tx)} #skyStage .ztxt{align-self:center;font:500 12px var(--mono);color:#9DA5B1;margin-right:4px}
+#main [data-del]{min-width:40px;min-height:40px}
+.gbanner .btn{min-height:40px;min-width:40px}

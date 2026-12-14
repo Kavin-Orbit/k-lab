@@ -48,7 +48,7 @@ export function render(root, { VERSION, SIMNAME, cardsHTML }) {
   // ---- tonight (computed after the page shows)
   setTimeout(async () => {
     const site = loadSite(), el = root.querySelector('#dSky'); if (!el || !el.isConnected) return;
-    root.querySelector('#dSite').textContent = (site.name || 'here').toUpperCase();
+    const ds = el.querySelector('#dSite'); if (ds) ds.textContent = (site.name || 'here').toUpperCase();   // the page may have been redrawn meanwhile
     try {
       const mp = moonPhase(now), rows = [`<div class="drow"><span>🌙 ${phaseName(mp)}</span><span class="muted small">${Math.round(mp.fraction * 100)}% lit</span></div>`];
       const t0 = new Date(), sr = riseSet('Sun', t0, site, -12); let a = sr.set || t0, b = new Date(a.getTime() + 13 * 3600000);
