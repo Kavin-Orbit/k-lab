@@ -10,13 +10,14 @@ export async function load() {
   try { const r = await fetch('data/news.json', { cache: 'no-cache' }); if (!r.ok) return null; const n = await r.json(); return n && Array.isArray(n.items) ? n : null; } catch (e) { return null; }
 }
 
-/** Home card: the three newest headlines. Hidden until the first news file exists. */
-export async function card(el) {
-  const n = await load(); if (!el || !el.isConnected || !n || !n.items.length) return;
-  const items = n.items.filter(i => safeUrl(i.link)), k = unseen(items, seenIds());
-  el.innerHTML = `<div class="panel ncard"><div class="row" style="justify-content:space-between;gap:8px"><div class="code">PHYSICS TODAY</div><div class="code" style="color:var(--blue)">${k ? `${k} NEW` : ''}</div></div>
-    ${items.slice(0, 3).map(i => `<a class="drow" href="#/news"><span>${esc(i.title)}</span><span class="small muted" style="white-space:nowrap">${esc(i.source)}</span></a>`).join('')}
-    <a class="small" href="#/news" style="display:inline-block;margin-top:8px">See all ${items.length} stories →</a></div>`;
+/** Number of stories not seen yet (for the Home tile). */
+export const newCount = items => unseen(items, seenIds());
+/** Home: the newest story, with its two links. */
+export function topStory(el, n) {
+  const i = n && n.items.find(x => safeUrl(x.link)); if (!el || !el.isConnected || !i) return; const href = i.klab && safeHref(i.klab.href);
+  el.innerHTML = `<div class="dsec"><span class="code">TOP STORY</span><a class="code" href="#/news" style="color:var(--blue)">ALL ${n.items.length} →</a></div>
+    <article class="panel nitem"><div class="nmeta"><span>${esc(i.source)} · ${esc(shortDate(i.date))}</span><span class="ntag">${esc(TOPIC_LABEL[i.topic] || '')}</span></div>
+    <h2 class="nt">${esc(i.title)}</h2><div class="row nbtns"><a class="btn g sm" href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">Read at ${esc(i.source)} ↗</a>${href ? `<a class="btn g sm nk" href="${esc(href)}">${esc(i.klab.label)}</a>` : ''}</div></article>`;
 }
 
 export function mount(root) {

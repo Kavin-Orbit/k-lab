@@ -22,72 +22,89 @@ export function remember(hash, label) {
   try { const r = JSON.parse(localStorage.getItem('klab.recent') || '[]').filter(x => x.h !== hash); r.unshift({ h: hash, label, ts: Date.now() }); localStorage.setItem('klab.recent', JSON.stringify(r.slice(0, 8))); } catch (e) { }
 }
 
-export function render(root, { VERSION, SIMNAME, cardsHTML }) {
+export function render(root, { VERSION }) {
+  // CR-10: one screen with a clear order: greeting → note → your next step → four tiles → top story.
   const now = new Date(), h = now.getHours(), g = h < 5 ? 'Good night' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : h < 22 ? 'Good evening' : 'Good night';
   let noteSeen = false; try { noteSeen = localStorage.getItem('klab.noteSeen') === '1'; } catch (e) { }
-  const [body, sign] = NOTE.split(' — Mom & Dad');
-  root.innerHTML = `<div class="top"><div><div class="code">${now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).toUpperCase()}</div><h1 class="h1">${g}, Kavin</h1></div><a href="#/settings" class="btn g sm" aria-label="Settings">Settings</a></div>
-    <details class="panel dnote" ${noteSeen ? '' : 'open'} id="dNote"><summary><span class="code" style="color:#FFB454">A NOTE FROM MOM &amp; DAD</span></summary>
+  const [body] = NOTE.split(' — Mom & Dad');
+  root.innerHTML = `<div class="top"><div><div class="code">${now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).toUpperCase()}</div><h1 class="h1">${g}, Kavin</h1></div><a href="#/settings" class="btn g sm" aria-label="Settings">Settings</a></div>
+    <details class="panel dnote${noteSeen ? ' chip' : ''}" ${noteSeen ? '' : 'open'} id="dNote"><summary><span class="code" style="color:#FFB454">${noteSeen ? '♥ ' : ''}A NOTE FROM MOM &amp; DAD</span></summary>
       <p class="dnote-body">${esc(body)}</p><p class="dnote-sign">— Mom &amp; Dad</p></details>
-    <div class="dgrid">
-      <div class="panel" id="dSky"><div class="code">TONIGHT · <span id="dSite"></span></div><div class="small muted" style="margin-top:6px">Working out tonight’s sky…</div></div>
-      <div class="panel" id="dGo"><div class="code">CARRY ON</div><div id="dRecent"></div></div>
-      <div class="panel" id="dProg"><div class="code">YOUR PROGRESS</div><div id="dProgIn" class="small muted" style="margin-top:6px">…</div></div>
-      <div class="panel" id="dNext"><div class="code">SUGGESTED NEXT</div><div id="dNextIn" class="small muted" style="margin-top:6px">…</div></div>
+    <div class="dhome">
+      <section class="panel dhero" id="dHero" aria-label="Your next step"><div class="code dhk">YOUR NEXT STEP</div><div class="dht">…</div></section>
+      <div class="dtiles">
+        <a class="dtile" href="#/sky" id="tSky"><span class="code">TONIGHT</span><span class="da" aria-hidden="true">→</span><span class="dv">…</span><span class="dm">Working out tonight’s sky</span></a>
+        <a class="dtile" href="#/news" id="tNews"><span class="code">PHYSICS TODAY</span><span class="da" aria-hidden="true">→</span><span class="dv">…</span><span class="dm"></span></a>
+        <a class="dtile" href="#/study" id="tProg"><span class="code">PROGRESS</span><span class="da" aria-hidden="true">→</span><span class="dv"><span class="dring" style="--p:0"><b>0</b></span></span><span class="dm">…</span></a>
+        <a class="dtile" href="#/play" id="tPlay"><span class="code">PLAY</span><span class="da" aria-hidden="true">→</span><span class="dv">…</span><span class="dm"></span></a>
+      </div>
+      <div id="dNews"></div>
     </div>
-    <div id="dNews"></div>
     <div id="dApod"></div>
-    ${cardsHTML}
-    <div class="small muted" style="margin-top:18px">K-Lab ${esc(VERSION)}</div>`;
+    <div class="small muted" style="margin-top:18px">K-Lab ${esc(VERSION)} · <a href="#/start">Tour of K-Lab</a></div>`;
   const note = root.querySelector('#dNote'); try { if (!noteSeen) localStorage.setItem('klab.noteSeen', '1'); } catch (e) { }
-
-  // ---- carry on
+  const set = (id, v, m, href) => { const t = root.querySelector('#' + id); if (!t || !t.isConnected) return; if (v != null) t.querySelector('.dv').innerHTML = v; if (m != null) t.querySelector('.dm').innerHTML = m; if (href) t.href = href; };
   let rec = []; try { rec = JSON.parse(localStorage.getItem('klab.recent') || '[]'); } catch (e) { }
-  root.querySelector('#dRecent').innerHTML = rec.length ? rec.slice(0, 3).map(r => `<a class="drow" href="${esc(r.h)}"><span>${esc(r.label)}</span><span class="muted small">${dayName(new Date(r.ts))}</span></a>`).join('')
-    : `<div class="small muted" style="margin-top:6px">Nothing yet. A good start: <a href="#/start">the one-page tour</a>, then <a href="#/lab/kepler">Kepler orbits</a>.</div>`;
 
-  // ---- tonight (computed after the page shows)
+  // ---- tile: tonight (the best thing to see; the ISS when it makes a good pass within a day)
   setTimeout(async () => {
-    const site = loadSite(), el = root.querySelector('#dSky'); if (!el || !el.isConnected) return;
-    const ds = el.querySelector('#dSite'); if (ds) ds.textContent = (site.name || 'here').toUpperCase();   // the page may have been redrawn meanwhile
+    const site = loadSite(); if (!root.querySelector('#tSky')) return;
+    root.querySelector('#tSky').title = 'Tonight’s sky over ' + (site.name || 'your location');
     try {
-      const mp = moonPhase(now), rows = [`<div class="drow"><span>🌙 ${phaseName(mp)}</span><span class="muted small">${Math.round(mp.fraction * 100)}% lit</span></div>`];
+      const mp = moonPhase(now), moon = `Moon ${Math.round(mp.fraction * 100)}% lit`;
       const t0 = new Date(), sr = riseSet('Sun', t0, site, -12); let a = sr.set || t0, b = new Date(a.getTime() + 13 * 3600000);
       if (position('Sun', t0, site).alt * R2D < -12) a = t0; const nr = riseSet('Sun', a, site, -12); if (nr.rise) b = nr.rise;
-      // planet: the highest one visible now (or at nightfall); otherwise the next one to climb above 20° before dawn
       const darkNow = position('Sun', now, site).alt * R2D < -12, ref = darkNow ? now : a; let best = null;
       for (const body of ['Venus', 'Jupiter', 'Saturn', 'Mars', 'Mercury']) { const p = position(body, ref, site), alt = p.alt * R2D; if (alt > 15 && (!best || alt > best.alt)) best = { body, alt, az: p.az * R2D, t: ref, now: true }; }
       if (!best) for (let tt = ref.getTime(); tt <= b.getTime() && !best; tt += 15 * 60000) for (const body of ['Venus', 'Jupiter', 'Saturn', 'Mars', 'Mercury']) { const p = position(body, new Date(tt), site), alt = p.alt * R2D; if (alt > 20) { best = { body, alt, az: p.az * R2D, t: new Date(tt), now: false }; break; } }
-      rows.push(best ? `<div class="drow"><span>🪐 ${best.body}</span><span class="muted small">${best.now ? (darkNow ? 'now' : 'after dark, ' + tm(best.t)) : 'from ' + tm(best.t)} · ${Math.round(best.alt)}° high, ${compass(best.az)}</span></div>` : '<div class="drow"><span>🪐 No bright planet high in the sky tonight</span></div>');
-      let iss = '<div class="drow"><span>🛰 ISS</span><span class="muted small">orbit data not available</span></div>';
-      for (const url of ['data/iss.txt', 'src/data/iss-fallback.txt']) { try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) continue; const sat = parseTLE(await r.text());
-        if (dataAge(sat.epoch).status === 'expired') { iss = '<div class="drow"><span>🛰 ISS</span><span class="muted small">orbit data too old; open Sky when online</span></div>'; break; }
-        const vis = passes(sat, site, new Date(), new Date(Date.now() + 5 * 86400000), 10).filter(q => q.visible), p = vis.find(q => q.maxEl >= 30) || vis[0];   // the next good pass: high ones are much easier to see
-        iss = p ? `<div class="drow"><span>🛰 ISS ${dayName(p.rise)}, ${tm(p.rise)}</span><span class="muted small">${Math.round(p.maxEl)}° high · ${compass(p.riseAz)} → ${compass(p.setAz)}</span></div>` : '<div class="drow"><span>🛰 ISS</span><span class="muted small">no visible pass in the next 5 days</span></div>'; break; } catch (e) { } }
-      rows.push(iss);
-      if (el.isConnected) el.innerHTML = `<div class="code">TONIGHT · ${esc((site.name || 'here').toUpperCase())}</div><div style="margin-top:4px">${rows.join('')}</div><a class="small" href="#/sky">Open the sky map →</a>`;
-    } catch (e) { if (el.isConnected) el.innerHTML = `<div class="code">TONIGHT</div><a class="small" href="#/sky">Open the sky map →</a>`; }
+      let iss = null;
+      for (const url of ['data/iss.txt', 'src/data/iss-fallback.txt']) { try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) continue; const sat = parseTLE(await r.text()); if (dataAge(sat.epoch).status === 'expired') break;
+        const vis = passes(sat, site, new Date(), new Date(Date.now() + 86400000), 10).filter(q => q.visible && q.maxEl >= 30); iss = vis[0] || null; break; } catch (e) { } }
+      if (iss) set('tSky', `🛰 ${tm(iss.rise)}`, `ISS ${dayName(iss.rise).toLowerCase()}, ${Math.round(iss.maxEl)}° high, ${compass(iss.riseAz)} → ${compass(iss.setAz)} · ${moon}`);
+      else if (best) set('tSky', `🪐 ${best.now && darkNow ? 'Now' : tm(best.t)}`, `${best.body}${best.now ? (darkNow ? ' is up' : ' after dark') : ' rises'}, ${Math.round(best.alt)}° high, ${compass(best.az)} · ${moon}`);
+      else set('tSky', `🌙 ${Math.round(mp.fraction * 100)}%`, `${phaseName(mp)} · no bright planet tonight`);
+    } catch (e) { set('tSky', '✦', 'Open the sky map'); }
   }, 60);
 
-  // ---- progress and suggested next
+  // ---- hero, progress and play (from the problem files and saved progress)
   (async () => {
-    const problems = {}, total = {};
-    for (const [C, f] of COURSES) { try { const r = await fetch(`src/data/${f}.json`); if (r.ok) for (const p of await r.json()) { problems[p.id] = { course: p.course, topic: p.topic }; total[C] = (total[C] || 0) + 1; } } catch (e) { } }
+    const problems = {}, order = {}, total = {};
+    for (const [C, f] of COURSES) { try { const r = await fetch(`src/data/${f}.json`); if (r.ok) { const L = await r.json(); order[f] = L.map(p => p.id); for (const p of L) { problems[p.id] = { course: p.course, topic: p.topic, title: p.title }; total[C] = (total[C] || 0) + 1; } } } catch (e) { } }
     const progress = await store.all('progress').catch(() => []), by = Object.fromEntries(progress.map(p => [p.id, p]));
-    const solved = C => progress.filter(p => problems[p.id] && problems[p.id].course === C && p.solved && !p.revealed).length;
-    const stars = SL.reduce((s, L) => s + (by['game:slingshot:' + L.id]?.stars || 0), 0), photon = PL.filter(L => by['game:photon:' + L.id]).length;
-    const bar = (n, d) => `<span class="dbar"><i style="width:${d ? Math.round(100 * n / d) : 0}%"></i></span>`;
-    const pe = root.querySelector('#dProgIn'); if (!pe || !pe.isConnected) return;
-    pe.classList.remove('muted');
-    pe.innerHTML = COURSES.filter(([C]) => total[C]).map(([C, f]) => `<a class="drow" href="#/study/${f}"><span class="code" style="min-width:64px">${C}</span>${bar(solved(C), total[C])}<span class="small muted">${solved(C)}/${total[C]}</span></a>`).join('')
-      + `<a class="drow" href="#/play/slingshot"><span>Slingshot</span><span class="small" style="color:#FFB454">${stars} / ${3 * SL.length} ★</span></a><a class="drow" href="#/play/photon"><span>Photon</span><span class="small muted">${photon}/${PL.length} solved</span></a>`;
-    const I = insights({ progress, problems, experiments: [], notes: [] }), ne = root.querySelector('#dNextIn'); if (!ne) return;
-    if (I.revise.length) { const r = I.revise[0]; ne.classList.remove('muted'); ne.innerHTML = `<div><b>${esc(r.topic)}</b> <span class="code">${esc(r.course)}</span></div><div class="small muted" style="margin:2px 0 8px">${esc(r.why)}</div><a class="btn g sm" href="#/study/p/${esc(r.retry[0])}">Try ${esc(r.retry[0])} again</a>`; }
-    else { const first = Object.keys(problems).find(id => !by[id]); ne.innerHTML = first ? `Start a problem set: <a href="#/study/p/${esc(first)}">${esc(first)}</a>. Suggestions appear here once you have tried a few.` : 'Everything attempted. Try the games, or the Formula Explorer.'; }
+    const isSolved = id => by[id] && by[id].solved && !by[id].revealed, nAll = Object.keys(problems).length, nSolved = Object.keys(problems).filter(isSolved).length;
+    const stars = SL.reduce((s, L) => s + (by['game:slingshot:' + L.id]?.stars || 0), 0);
+    if (!root.querySelector('#dHero')) return;
+    // progress ring
+    const pct = nAll ? Math.max(nSolved ? 3 : 0, Math.round(100 * nSolved / nAll)) : 0;
+    set('tProg', `<span class="dring" style="--p:${pct}"><b>${nSolved}</b></span>`, `of ${nAll} problems solved · ${stars} ★ in Slingshot`);
+    // play: the next level to try (first Slingshot level without 3 stars, else Photon)
+    const sNext = SL.find(L => (by['game:slingshot:' + L.id]?.stars || 0) < 3), pNext = PL.find(L => !by['game:photon:' + L.id]);
+    if (sNext) set('tPlay', `Level ${sNext.id}`, `Slingshot: ${esc(sNext.name)}`, `#/play/slingshot/${sNext.id}`);
+    else if (pNext) set('tPlay', `Level ${pNext.id}`, `Photon: ${esc(pNext.name)}`, `#/play/photon/${pNext.id}`);
+    else set('tPlay', 'All done', 'Every level solved. Try for fewer moves.');
+    // your next step: tour → revise → carry on in the course you used last → start this term's course
+    const I = insights({ progress, problems, experiments: [], notes: [] }); let started = false; try { started = localStorage.getItem('klab.started') === '1'; } catch (e) { }
+    const lastProb = progress.filter(p => problems[p.id]).sort((a, b) => (b.ts || 0) - (a.ts || 0))[0];
+    const hero = (title, sub, href, btn, frac) => `<div class="code dhk">YOUR NEXT STEP</div><div class="dht">${title}</div><div class="dhs">${sub}</div>${frac != null ? `<span class="dbar dhb"><i style="width:${Math.max(frac ? 2 : 0, Math.round(100 * frac))}%"></i></span>` : ''}<a class="btn" href="${esc(href)}">${btn}</a>`;
+    let html;
+    if (!started && !progress.length) html = hero('Take the two-minute tour', 'See what is inside K-Lab: the Lab, Study, the games and tonight’s sky. Then start your first problem.', '#/start', 'Start the tour →');
+    else if (I.revise.length) { const r = I.revise[0]; html = hero(`Revise: ${esc(r.topic)}`, `${esc(r.course)} · ${esc(r.why)}`, `#/study/p/${r.retry[0]}`, `Try ${esc(r.retry[0])} again →`); }
+    else {
+      const cid = lastProb ? lastProb.id.split('-')[0].toLowerCase() : 'mat281', ids = order[cid] || order.mat281 || [], next = ids.find(id => !isSolved(id));
+      const C = (COURSES.find(c => c[1] === cid) || COURSES[0])[0], done = ids.filter(isSolved).length, label = C === 'MAT281' ? 'MAT281 / MAT283' : C;
+      html = next ? hero(`${label} · ${esc(problems[next].topic)}`, `${lastProb ? 'Carry on where you stopped' : 'For your January courses'}: ${esc(problems[next].title)}. ${done} of ${ids.length} solved.`, `#/study/p/${next}`, lastProb ? 'Continue →' : 'Start →', ids.length ? done / ids.length : 0)
+        : hero(`${label}: all solved`, 'Pick another course, or try the games.', '#/study', 'Open Study →');
+    }
+    const recent = rec.slice(0, 2);
+    const he = root.querySelector('#dHero'); if (!he || !he.isConnected) return;
+    he.innerHTML = html + (recent.length ? `<div class="dhr small"><span class="muted">Recently:</span> ${recent.map(r => `<a href="${esc(r.h)}">${esc(r.label)}</a>`).join(' · ')}</div>` : '');
   })();
 
-  // ---- Physics today (CR-09): three newest headlines, once the first news file exists
-  import('./news.js').then(N => N.card(root.querySelector('#dNews'))).catch(() => {});
+  // ---- tile and top story: Physics today (CR-09)
+  import('./news.js').then(async N => { const n = await N.load(), t = root.querySelector('#tNews'); if (!t || !t.isConnected) return;
+    if (!n || !n.items.length) { set('tNews', 'Soon', 'Physics news arrives with the next update'); return; }
+    const k = N.newCount(n.items); set('tNews', k ? `<span style="color:var(--blue)">${k}</span> new` : `${n.items.length} stories`, esc(n.items.slice(0, 3).map(i => i.title.split(/[:,]/)[0]).join(' · ')));
+    N.topStory(root.querySelector('#dNews'), n); }).catch(() => {});
 
   // ---- NASA picture of the day (only when the daily file is present)
   (async () => { try { const r = await fetch('data/apod.json', { cache: 'no-cache' }); if (!r.ok) return; const a = await r.json(); if (!a || !a.title) return;

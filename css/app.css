@@ -279,3 +279,28 @@ body.sky-dark canvas{background:transparent}
 .nend{text-align:center;color:var(--mu);font-size:14px;margin:16px 0 8px;max-width:780px}
 #dNews:empty{display:none}
 .ncard{margin-top:12px}
+/* CR-10 · Home: one screen with a clear order */
+.dnote.chip{display:inline-block;padding:8px 14px;border-radius:999px;border-left:0;border:1px solid rgba(255,180,84,.28);margin-bottom:12px}
+.dnote.chip summary::after{content:''}
+.dnote.chip[open]{display:block;border-radius:var(--r);border:0;border-left:3px solid #FFB454;padding:16px}
+.dnote.chip[open] summary::after{content:'−'}
+.dhome{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:900px){.dhome{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}.dhome #dNews{grid-column:1/-1}}
+.dhero{background:linear-gradient(135deg,rgba(90,169,255,.16),rgba(90,169,255,.05));border:1px solid rgba(90,169,255,.28);padding:18px}
+.dhk{color:var(--blue)}
+.dht{font:600 20px/1.3 var(--sans);margin:8px 0 6px}
+.dhs{color:var(--mu);font-size:14.5px;line-height:1.45;margin-bottom:12px}
+.dhb{display:block;margin:0 0 14px;height:6px}.dhb i{background:var(--blue)}
+.dhr{margin-top:12px;line-height:1.6}
+.dtiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dtile{position:relative;display:flex;flex-direction:column;gap:4px;background:var(--s1);border-radius:14px;padding:13px 13px 14px;min-height:118px;text-decoration:none;color:inherit;min-width:0}
+.dtile:hover{background:var(--s2)}
+.dtile .code{padding-right:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dtile .da{position:absolute;right:12px;top:10px;color:var(--blue)}
+.dtile .dv{font:600 22px/1.2 var(--sans);margin-top:6px}
+.dtile .dm{font-size:13px;line-height:1.4;color:var(--mu);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.dring{--p:0;display:inline-flex;width:48px;height:48px;border-radius:50%;background:conic-gradient(var(--green) calc(var(--p)*1%),var(--s2) 0);align-items:center;justify-content:center;vertical-align:middle}
+.dring b{width:38px;height:38px;border-radius:50%;background:var(--s1);display:flex;align-items:center;justify-content:center;font:600 14px var(--sans)}
+.dtile:hover .dring b{background:var(--s2)}
+.dsec{display:flex;justify-content:space-between;align-items:center;margin:6px 2px 8px}
+:root[data-theme=light] .dtile{box-shadow:0 1px 2px rgba(20,23,28,.06),0 0 0 1px #E3E7EC}

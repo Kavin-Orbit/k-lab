@@ -65,13 +65,7 @@ const VIEWS = {
       <div class="cards">${START.areas.map(([h, t, d]) => `<a class="card" href="${h}"><div class="t">${esc(t)}</div><div class="m" style="white-space:normal">${esc(d)}</div></a>`).join('')}</div>
       <div class="h2">GOOD TO KNOW</div><div class="panel" style="max-width:760px"><ul class="startlist">${START.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
       <div class="row" style="margin-top:14px"><a class="btn" href="#/">Go to Home</a></div>`; },
-  home: async root => { const D = await import('./dashboard.js'); D.render(root, { VERSION, SIMNAME, cardsHTML: `<div class="h2">EXPLORE</div><div class="explore">${[
-      ['#/lab', 'lab', 'Lab', '13 simulations · orbits, chaos, fields, light, quantum, lab tools'],
-      ['#/study', 'study', 'Study', '6 courses · 205 problems · 78 formulas · maths tools'],
-      ['#/play', 'play', 'Play', 'Slingshot and Photon · 25 levels'],
-      ['#/sky', 'sky', 'Sky', 'Tonight’s sky · planets · ISS passes'],
-      ['#/notebook', 'book', 'Notebook', 'Notes · saved experiments · Compare · Insights'],
-      ['#/start', 'start', 'Start here', 'A one-page tour of K-Lab']].map(([h, ic, t, m]) => `<a class="xtile" href="${h}"><span class="xic">${XICON[ic]}</span><span><span class="t">${t}</span><span class="m">${m}</span></span></a>`).join('')}</div>` }); },
+  home: async root => { const D = await import('./dashboard.js'); D.render(root, { VERSION }); },
   lab: async root => { root.innerHTML = `<div class="top"><div><div class="code">PHYSICS LAB</div><h1 class="h1">Simulations</h1></div></div>
       <p class="lead">Every simulation runs a stated mathematical model with live accuracy checks. Open the model card on any simulation to see the equations, method and tests.</p>
       <div class="gamesrow"><a class="panel row" href="#/play/slingshot" style="text-decoration:none;color:inherit;justify-content:space-between"><div><div class="code">GAME · GRAVITY</div><div style="font:500 17px var(--sans)">Slingshot</div><div class="small muted">Plan space missions with gravity assists</div></div><span class="btn g sm">Play</span></a><a class="panel row" href="#/play/photon" style="text-decoration:none;color:inherit;justify-content:space-between"><div><div class="code">GAME · LIGHT</div><div style="font:500 17px var(--sans)">Photon</div><div class="small muted">Guide light with mirrors, prisms and lenses</div></div><span class="btn g sm">Play</span></a></div>
