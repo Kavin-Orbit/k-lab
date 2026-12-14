@@ -5,7 +5,7 @@ import { captureAll } from './ui/capture.js';
 import { installGuide, resetSeen } from './ui/guide.js';
 import { THEMES, getTheme, setTheme, applyTheme } from './ui/theme.js';
 import { START } from './data/guide.js';
-export const VERSION = '2.0.0-m5';
+export const VERSION = '2.0';
 
 const NAV = [['home', 'HOME', '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>'],
   ['lab', 'LAB', '<circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-25 12 12)" fill="none" stroke="currentColor" stroke-width="1.7"/>'],
@@ -96,7 +96,7 @@ const VIEWS = {
       <div class="panel"><label class="row" style="min-height:44px;justify-content:space-between"><span>Reduce motion</span><input type="checkbox" id="rm" ${localStorage.getItem('klab.rm') === '1' ? 'checked' : ''}></label>
         <div class="row" style="min-height:44px;justify-content:space-between"><span>Offline copy</span><b id="offst" class="small" style="color:var(--mu)">checking…</b></div>
         <label class="row" style="min-height:44px;justify-content:space-between"><span>Show performance meter (frames per second)</span><input type="checkbox" id="fpsT" ${localStorage.getItem('klab.fps') === '1' ? 'checked' : ''}></label></div>
-      <div class="panel small muted">K-Lab ${VERSION} · Milestone ${VERSION.split("-m")[1] || ""} preview</div></div>`;
+      <div class="panel small muted">K-Lab ${VERSION} · December 2026</div></div>`;
     root.querySelectorAll('#themes [data-theme]').forEach(b => b.onclick = () => { setTheme(b.dataset.theme); root.querySelectorAll('#themes [data-theme]').forEach(x => x.classList.toggle('g', x !== b)); });
     $('#bGuides', root).onclick = () => { resetSeen(); toast('Each screen will explain itself again on your next visit'); };
     $('#bk', root).onclick = async () => { const b = await store.exportBackup(VERSION), blob = new Blob([JSON.stringify(b, null, 1)], { type: 'application/json' }), u = URL.createObjectURL(blob), a = document.createElement('a');
