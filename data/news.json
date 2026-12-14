@@ -1,0 +1,239 @@
+{
+ "updated": "2026-12-14T08:53+00:00",
+ "items": [
+  {
+   "id": "acfae67541b0",
+   "title": "Scientists capture the first moments of electron motion in liquids",
+   "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+   "date": "2026-12-13T22:40+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "d9435b160c23",
+   "title": "Time itself may have a tiny flaw that no clock can escape",
+   "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+   "date": "2026-12-13T13:13+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "37ea5d43a887",
+   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+   "summary": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+   "date": "2026-12-13T12:14+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "1fd176100c97",
+   "title": "Light can be tied into bright, complex knots",
+   "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-bright-complex.html",
+   "date": "2026-12-12T18:20+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "615ebd96dfc0",
+   "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+   "date": "2026-12-12T13:45+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/study/formulas",
+    "label": "Formula Explorer"
+   }
+  },
+  {
+   "id": "dcf3fbe2b999",
+   "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+   "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+   "date": "2026-12-12T13:22+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/pendulum",
+    "label": "Try: double pendulum"
+   }
+  },
+  {
+   "id": "e5601e13022e",
+   "title": "How drones could help monitor livestock",
+   "summary": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas. Drones could make this task easier by providing an aerial…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-drones-livestock.html",
+   "date": "2026-12-12T02:20+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
+   "id": "e7b4db4002af",
+   "title": "Next-generation ALMA Band 6 receiver achieves first light",
+   "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-generation-alma-band.html",
+   "date": "2026-12-11T22:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "eff0be95d6ba",
+   "title": "Motion of Free Falling Object",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+   "date": "2026-12-11T17:04+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy111",
+    "label": "Practise: PHY111"
+   }
+  },
+  {
+   "id": "e38876faaafc",
+   "title": "Free Fall without Air Resistance",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+   "date": "2026-12-11T17:04+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/projectile",
+    "label": "Try: air drag"
+   }
+  },
+  {
+   "id": "e2073fb23252",
+   "title": "Falling Object with Air Resistance",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+   "date": "2026-12-11T17:04+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/projectile",
+    "label": "Try: air drag"
+   }
+  },
+  {
+   "id": "82b71579a92f",
+   "title": "Modeling Fluctuations in Electric Power Grids",
+   "summary": "Author(s): Michael Schirber Researchers characterized power fluctuations in two large electricity networks with a theoretical model—a tool that may be increasingly important with the growth of renewable energy. [Physics…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.173",
+   "date": "2026-12-11T10:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "3fefb267837c",
+   "title": "Electrolyte Flow Gives Particles a Lift",
+   "summary": "Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu Dec 10, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s154",
+   "date": "2026-12-10T10:00+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/gauss",
+    "label": "Try: field lines"
+   }
+  },
+  {
+   "id": "8edd9deee373",
+   "title": "Efficiency Boost for Particle Accelerators",
+   "summary": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics 19, s162] Published Thu Dec 10, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s162",
+   "date": "2026-12-10T10:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "776e1f2f5246",
+   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+   "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.…",
+   "source": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "date": "2026-12-10T09:40+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "source": "ESA",
+   "ok": true,
+   "kept": 3
+  },
+  {
+   "source": "NASA",
+   "ok": true,
+   "kept": 3
+  },
+  {
+   "source": "ScienceDaily",
+   "ok": true,
+   "kept": 10
+  },
+  {
+   "source": "Phys.org",
+   "ok": true,
+   "kept": 30
+  },
+  {
+   "source": "APS Physics",
+   "ok": true,
+   "kept": 8
+  },
+  {
+   "source": "Quanta Magazine",
+   "ok": true,
+   "kept": 2
+  },
+  {
+   "source": "CERN",
+   "ok": false,
+   "kept": 0
+  },
+  {
+   "source": "Government of India",
+   "ok": true,
+   "kept": 0
+  }
+ ]
+}
