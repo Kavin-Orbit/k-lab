@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-14T14:36+00:00",
+ "updated": "2026-12-15T02:20+00:00",
  "items": [
+  {
+   "id": "620bad847e61",
+   "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
+   "summary": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+   "date": "2026-12-15T00:40+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "b4be408b841d",
+   "title": "A first-order polarization process as an alternative to antiferroelectricity",
+   "summary": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Liège has demonstrated that double hysteresis loops—characteristic of antiferroelectric materials—can also be achieved…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
+   "date": "2026-12-15T00:20+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "79bb87eb31ab",
+   "title": "DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters",
+   "summary": "Imagine trying to place a handful of tiny lights exactly where you want them in three-dimensional space—not approximately but with atomic precision. That is the challenge our team at CEA-Grenoble and the Institute for…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html",
+   "date": "2026-12-14T22:20+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "a7b8d0cea238",
+   "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
+   "summary": "Researchers have discovered a new way to produce structural colors using plasmonic surfaces. These ultrathin surfaces contain nanoscale metal structures that interact with light. Until now, their optical properties have…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-ultrathin-metal-surfaces-shifting-nanoscale.html",
+   "date": "2026-12-14T22:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "390fd8b0184a",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "date": "2026-12-14T21:57+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "7cc44b529646",
+   "title": "Cyclones Spinning in Opposite Directions",
+   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "date": "2026-12-14T19:08+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "9cc9f502a4d0",
+   "title": "NASA Data to Discovery Challenge",
+   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "date": "2026-12-14T14:44+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
   {
    "id": "74b6d1800b94",
    "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
@@ -28,6 +119,29 @@
    }
   },
   {
+   "id": "70946af8044c",
+   "title": "The Dawn of Nuclear Timekeeping",
+   "summary": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental physics. [Physics 19, 172] Published…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.172",
+   "date": "2026-12-14T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "52a7968aae71",
+   "title": "Highlights of the Year",
+   "summary": "Physics Magazine Editors pick their favorite stories from 2026. [Physics 19, 174] Published Mon Dec 14, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.174",
+   "date": "2026-12-14T10:00+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
    "id": "b3c539a98946",
    "title": "Diamonds aren’t forever at eight times the speed of sound",
    "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite…",
@@ -38,19 +152,6 @@
    "klab": {
     "href": "#/lab/projectile",
     "label": "Try: air drag"
-   }
-  },
-  {
-   "id": "acfae67541b0",
-   "title": "Scientists capture the first moments of electron motion in liquids",
-   "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-   "date": "2026-12-13T22:40+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
    }
   },
   {
@@ -80,45 +181,6 @@
    }
   },
   {
-   "id": "1fd176100c97",
-   "title": "Light can be tied into bright, complex knots",
-   "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-bright-complex.html",
-   "date": "2026-12-12T18:20+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "e7b4db4002af",
-   "title": "Next-generation ALMA Band 6 receiver achieves first light",
-   "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-generation-alma-band.html",
-   "date": "2026-12-11T22:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "b01935b22b29",
-   "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
-   "summary": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
-   "date": "2026-12-11T20:40+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
    "id": "82b71579a92f",
    "title": "Modeling Fluctuations in Electric Power Grids",
    "summary": "Author(s): Michael Schirber Researchers characterized power fluctuations in two large electricity networks with a theoretical model—a tool that may be increasingly important with the growth of renewable energy. [Physics…",
@@ -129,71 +191,6 @@
    "klab": {
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "3fefb267837c",
-   "title": "Electrolyte Flow Gives Particles a Lift",
-   "summary": "Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu Dec 10, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s154",
-   "date": "2026-12-10T10:00+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/gauss",
-    "label": "Try: field lines"
-   }
-  },
-  {
-   "id": "8edd9deee373",
-   "title": "Efficiency Boost for Particle Accelerators",
-   "summary": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics 19, s162] Published Thu Dec 10, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s162",
-   "date": "2026-12-10T10:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "776e1f2f5246",
-   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-   "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.…",
-   "source": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-   "date": "2026-12-10T09:40+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "3ca53c14e317",
-   "title": "Latest updates: BepiColombo's arrival at Mercury",
-   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-   "source": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "date": "2026-12-10T09:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "9e3e05c57ffe",
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory…",
-   "source": "Quanta Magazine",
-   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-   "date": "2026-12-09T17:05+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
    }
   }
  ],
@@ -206,12 +203,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 0
+   "kept": 3
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Phys.org",
@@ -221,12 +218,12 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 6
+   "kept": 8
   },
   {
    "source": "Quanta Magazine",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CERN",
