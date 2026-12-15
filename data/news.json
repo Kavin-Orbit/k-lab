@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-15T02:20+00:00",
+ "updated": "2026-12-15T14:31+00:00",
  "items": [
+  {
+   "id": "8d835ebcdc80",
+   "title": "A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation",
+   "summary": "Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research team investigated the fundamental characteristics of Mach wave…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html",
+   "date": "2026-12-15T13:50+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy121",
+    "label": "Practise: PHY121"
+   }
+  },
+  {
+   "id": "7a06db869210",
+   "title": "Hubble Reveals the Darker Side of Star Formation",
+   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "date": "2026-12-15T13:25+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "9e857ab641c0",
+   "title": "One of the biggest assumptions about dark matter may be wrong",
+   "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+   "date": "2026-12-15T04:26+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
   {
    "id": "620bad847e61",
    "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
@@ -38,19 +77,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "a7b8d0cea238",
-   "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
-   "summary": "Researchers have discovered a new way to produce structural colors using plasmonic surfaces. These ultrathin surfaces contain nanoscale metal structures that interact with light. Until now, their optical properties have…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-ultrathin-metal-surfaces-shifting-nanoscale.html",
-   "date": "2026-12-14T22:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -166,44 +192,18 @@
     "href": "#/lab/spacetime",
     "label": "Try: spacetime"
    }
-  },
-  {
-   "id": "37ea5d43a887",
-   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-   "summary": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-   "date": "2026-12-13T12:14+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "82b71579a92f",
-   "title": "Modeling Fluctuations in Electric Power Grids",
-   "summary": "Author(s): Michael Schirber Researchers characterized power fluctuations in two large electricity networks with a theoretical model—a tool that may be increasingly important with the growth of renewable energy. [Physics…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.173",
-   "date": "2026-12-11T10:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "NASA",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "ScienceDaily",
@@ -218,7 +218,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Quanta Magazine",
