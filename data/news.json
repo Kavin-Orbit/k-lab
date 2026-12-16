@@ -1,17 +1,82 @@
 {
- "updated": "2026-12-15T14:31+00:00",
+ "updated": "2026-12-16T01:46+00:00",
  "items": [
   {
-   "id": "8d835ebcdc80",
-   "title": "A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation",
-   "summary": "Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research team investigated the fundamental characteristics of Mach wave…",
+   "id": "0773aee1873c",
+   "title": "X-ray method reveals hidden defects in qubits",
+   "summary": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html",
-   "date": "2026-12-15T13:50+00:00",
-   "topic": "mechanics",
+   "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+   "date": "2026-12-15T22:00+00:00",
+   "topic": "quantum",
    "klab": {
-    "href": "#/study/phy121",
-    "label": "Practise: PHY121"
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "628f54a767d4",
+   "title": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process",
+   "summary": "Exploring the origin of heavy elements in the universe is a central topic in nuclear astrophysics. The weak rapid neutron-capture process (weak r-process), first proposed about two decades ago, is the only known…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
+   "date": "2026-12-15T21:40+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "e08a27277d40",
+   "title": "Reading spin waves with simple circuits improves computing while cutting measurements",
+   "summary": "A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both higher performance and simpler circuitry in physical reservoir…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-simple-circuits.html",
+   "date": "2026-12-15T19:40+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "5a2b14dc2aae",
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "date": "2026-12-15T18:21+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/projectile",
+    "label": "Try: air drag"
+   }
+  },
+  {
+   "id": "67a07fae46eb",
+   "title": "Light and mechanical activation work together to break ferrocene nanohoops",
+   "summary": "At the heart of new research from the University of Amsterdam is ferrocene, a molecule with a ferrous (Fe(II)) ion sandwiched between two cyclopentadienyl rings. It is a chemically robust, photostable molecule. However…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html",
+   "date": "2026-12-15T17:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "5afab52ddb04",
+   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "date": "2026-12-15T14:49+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -28,6 +93,19 @@
    }
   },
   {
+   "id": "f595c58ee8ae",
+   "title": "Filling a Vessel with Ultracold Neutrons",
+   "summary": "Author(s): Rachel Berkowitz A new facility’s first production run breaks the record for accumulating and storing the low-energy particles. [Physics 19, s152] Published Tue Dec 15, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s152",
+   "date": "2026-12-15T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
    "id": "9e857ab641c0",
    "title": "One of the biggest assumptions about dark matter may be wrong",
    "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues…",
@@ -41,77 +119,12 @@
    }
   },
   {
-   "id": "620bad847e61",
-   "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
-   "summary": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-   "date": "2026-12-15T00:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "b4be408b841d",
-   "title": "A first-order polarization process as an alternative to antiferroelectricity",
-   "summary": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Liège has demonstrated that double hysteresis loops—characteristic of antiferroelectric materials—can also be achieved…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
-   "date": "2026-12-15T00:20+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "79bb87eb31ab",
-   "title": "DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters",
-   "summary": "Imagine trying to place a handful of tiny lights exactly where you want them in three-dimensional space—not approximately but with atomic precision. That is the challenge our team at CEA-Grenoble and the Institute for…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html",
-   "date": "2026-12-14T22:20+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
    "id": "390fd8b0184a",
    "title": "NASA Invites Media to Boeing’s Starliner Launch",
    "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January…",
    "source": "NASA",
    "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
    "date": "2026-12-14T21:57+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "7cc44b529646",
-   "title": "Cyclones Spinning in Opposite Directions",
-   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-   "date": "2026-12-14T19:08+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
-   }
-  },
-  {
-   "id": "9cc9f502a4d0",
-   "title": "NASA Data to Discovery Challenge",
-   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "date": "2026-12-14T14:44+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -179,19 +192,6 @@
     "href": "#/lab/projectile",
     "label": "Try: air drag"
    }
-  },
-  {
-   "id": "d9435b160c23",
-   "title": "Time itself may have a tiny flaw that no clock can escape",
-   "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-   "date": "2026-12-13T13:13+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
-   }
   }
  ],
  "sources": [
@@ -203,7 +203,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 4
+   "kept": 6
   },
   {
    "source": "ScienceDaily",
@@ -213,12 +213,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 22
+   "kept": 18
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Quanta Magazine",
