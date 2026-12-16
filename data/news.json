@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-16T01:46+00:00",
+ "updated": "2026-12-16T13:38+00:00",
  "items": [
+  {
+   "id": "8b93f40c120b",
+   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+   "date": "2026-12-16T13:16+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "dcea2f820907",
+   "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+   "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+   "date": "2026-12-16T12:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "a49095ac3151",
+   "title": "Chemical clue leads custom AI model to new family of superconductors",
+   "summary": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "date": "2026-12-16T10:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "b380fd94a446",
+   "title": "Aqua Satellite Eyes Punjab Fires",
+   "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "date": "2026-12-16T05:01+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
   {
    "id": "0773aee1873c",
    "title": "X-ray method reveals hidden defects in qubits",
@@ -28,19 +80,6 @@
    }
   },
   {
-   "id": "e08a27277d40",
-   "title": "Reading spin waves with simple circuits improves computing while cutting measurements",
-   "summary": "A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both higher performance and simpler circuitry in physical reservoir…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-simple-circuits.html",
-   "date": "2026-12-15T19:40+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
    "id": "5a2b14dc2aae",
    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
    "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate…",
@@ -54,38 +93,12 @@
    }
   },
   {
-   "id": "67a07fae46eb",
-   "title": "Light and mechanical activation work together to break ferrocene nanohoops",
-   "summary": "At the heart of new research from the University of Amsterdam is ferrocene, a molecule with a ferrous (Fe(II)) ion sandwiched between two cyclopentadienyl rings. It is a chemically robust, photostable molecule. However…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html",
-   "date": "2026-12-15T17:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
    "id": "5afab52ddb04",
    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…",
    "source": "NASA",
    "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
    "date": "2026-12-15T14:49+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "7a06db869210",
-   "title": "Hubble Reveals the Darker Side of Star Formation",
-   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-   "date": "2026-12-15T13:25+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -116,19 +129,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "390fd8b0184a",
-   "title": "NASA Invites Media to Boeing’s Starliner Launch",
-   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "date": "2026-12-14T21:57+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -203,12 +203,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "Phys.org",
@@ -218,7 +218,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "Quanta Magazine",
