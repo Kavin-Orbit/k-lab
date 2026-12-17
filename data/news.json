@@ -1,39 +1,13 @@
 {
- "updated": "2026-12-16T13:38+00:00",
+ "updated": "2026-12-17T01:39+00:00",
  "items": [
   {
-   "id": "8b93f40c120b",
-   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "date": "2026-12-16T13:16+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "dcea2f820907",
-   "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
-   "summary": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using…",
+   "id": "4a95584816da",
+   "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+   "summary": "Materials that conduct electricity at room temperature without electrical resistance could revolutionize energy transmission, quantum technologies and many other technical applications. Typically, this phenomenon—known…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
-   "date": "2026-12-16T12:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
-   }
-  },
-  {
-   "id": "a49095ac3151",
-   "title": "Chemical clue leads custom AI model to new family of superconductors",
-   "summary": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
-   "date": "2026-12-16T10:00+00:00",
+   "link": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+   "date": "2026-12-16T23:40+00:00",
    "topic": "em",
    "klab": {
     "href": "#/study/phy112",
@@ -41,12 +15,12 @@
    }
   },
   {
-   "id": "b380fd94a446",
-   "title": "Aqua Satellite Eyes Punjab Fires",
-   "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-   "date": "2026-12-16T05:01+00:00",
+   "id": "b7ff4fd8ce10",
+   "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
+   "summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
+   "date": "2026-12-16T23:20+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -54,25 +28,51 @@
    }
   },
   {
-   "id": "0773aee1873c",
-   "title": "X-ray method reveals hidden defects in qubits",
-   "summary": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's…",
+   "id": "a0926a337270",
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "date": "2026-12-16T23:03+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "c47ee097c2b8",
+   "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
+   "summary": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
-   "date": "2026-12-15T22:00+00:00",
+   "link": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+   "date": "2026-12-16T23:00+00:00",
    "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "1d800d2f0443",
+   "title": "How static electricity makes surfaces less slippery",
+   "summary": "Rubbing surfaces together can generate static electricity: Think of what happens when you rub a balloon against your hair. One may wonder: Can the electricity generated by sliding surfaces also influence how easily they…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
+   "date": "2026-12-16T22:10+00:00",
+   "topic": "em",
    "klab": {
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
    }
   },
   {
-   "id": "628f54a767d4",
-   "title": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process",
-   "summary": "Exploring the origin of heavy elements in the universe is a central topic in nuclear astrophysics. The weak rapid neutron-capture process (weak r-process), first proposed about two decades ago, is the only known…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
-   "date": "2026-12-15T21:40+00:00",
+   "id": "3eea6106caa9",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "date": "2026-12-16T21:08+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -80,29 +80,65 @@
    }
   },
   {
-   "id": "5a2b14dc2aae",
-   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate…",
+   "id": "70e35e507419",
+   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa…",
    "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-   "date": "2026-12-15T18:21+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/projectile",
-    "label": "Try: air drag"
-   }
-  },
-  {
-   "id": "5afab52ddb04",
-   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-   "date": "2026-12-15T14:49+00:00",
+   "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "date": "2026-12-16T18:53+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "1d892bd33be8",
+   "title": "OSIRIS-APEX Sees Earth from a Distance",
+   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "date": "2026-12-16T16:45+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "3b15f84b6694",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
+   "source": "Quanta Magazine",
+   "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "date": "2026-12-16T14:55+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "9907e84373a5",
+   "title": "Reading a Tumor as a Material",
+   "summary": "Author(s): Haicen Yue Liquid-crystal physics offers clues to how invasive breast cancer organizes itself, potentially pointing to a prognostic tool and a possible avenue for treatment research. [Physics 19, 175]…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.175",
+   "date": "2026-12-16T10:00+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
+   "id": "8b773eac72a2",
+   "title": "Antineutrinos Uncover Gaps in Interaction Models",
+   "summary": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics 19, s158] Published Wed Dec 16, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s158",
+   "date": "2026-12-16T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
    }
   },
   {
@@ -156,42 +192,6 @@
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
    }
-  },
-  {
-   "id": "70946af8044c",
-   "title": "The Dawn of Nuclear Timekeeping",
-   "summary": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental physics. [Physics 19, 172] Published…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.172",
-   "date": "2026-12-14T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
-   }
-  },
-  {
-   "id": "52a7968aae71",
-   "title": "Highlights of the Year",
-   "summary": "Physics Magazine Editors pick their favorite stories from 2026. [Physics 19, 174] Published Mon Dec 14, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.174",
-   "date": "2026-12-14T10:00+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "b3c539a98946",
-   "title": "Diamonds aren’t forever at eight times the speed of sound",
-   "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-   "date": "2026-12-14T04:16+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/projectile",
-    "label": "Try: air drag"
-   }
   }
  ],
  "sources": [
@@ -203,7 +203,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 5
+   "kept": 8
   },
   {
    "source": "ScienceDaily",
@@ -213,12 +213,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 18
+   "kept": 17
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 6
+   "kept": 8
   },
   {
    "source": "Quanta Magazine",
