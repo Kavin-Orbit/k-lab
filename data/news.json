@@ -1,17 +1,147 @@
 {
- "updated": "2026-12-17T13:41+00:00",
+ "updated": "2026-12-18T01:40+00:00",
  "items": [
   {
-   "id": "f6bcb487265c",
-   "title": "Terra’s Parting Shot",
-   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+   "id": "196fbe7aa7a3",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to…",
    "source": "NASA",
-   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "date": "2026-12-17T05:00+00:00",
+   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "date": "2026-12-17T23:11+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "6e8f6e5c9a75",
+   "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+   "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+   "date": "2026-12-17T22:10+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "a24f077cf66c",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "date": "2026-12-17T22:05+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "a5cb54ea2ea3",
+   "title": "Extreme cold advance paves the way for interconnected quantum computers",
+   "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+   "date": "2026-12-17T22:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "0ed14396baff",
+   "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
+   "summary": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
+   "date": "2026-12-17T20:40+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "9a3828d02b42",
+   "title": "Seeing empty electronic states more clearly than ever",
+   "summary": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-electronic-states.html",
+   "date": "2026-12-17T19:40+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "c2ad49231e8f",
+   "title": "Northern Coalsack Nebula",
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "date": "2026-12-17T17:13+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "6647ef55655b",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "date": "2026-12-17T16:52+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "f3f1c53faa9d",
+   "title": "Mechanical Device Learns from Environment",
+   "summary": "Author(s): Sachin Rawat Researchers have constructed complex spring structures that occupy different stiffness states in response to changes in external forces. [Physics 19, 176] Published Thu Dec 17, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.176",
+   "date": "2026-12-17T10:00+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy111",
+    "label": "Practise: PHY111"
+   }
+  },
+  {
+   "id": "e97d3716f360",
+   "title": "Measuring Spin-Polarized Bosons at the Large Hadron Collider",
+   "summary": "Author(s): Marric Stephens New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Physics 19, s151] Published Thu Dec 17, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s151",
+   "date": "2026-12-17T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "89b5f9ec08de",
+   "title": "The Heaviest Gold Nuclei Are Tightly Bound",
+   "summary": "Author(s): Charles Day New mass measurements of heavy, neutron-rich nuclei uncover surprising anomalies in binding energies. [Physics 19, s167] Published Thu Dec 17, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s167",
+   "date": "2026-12-17T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
    }
   },
   {
@@ -25,97 +155,6 @@
    "klab": {
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "4b58b2282d96",
-   "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
-   "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
-   "date": "2026-12-17T04:20+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "3828d60c666b",
-   "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
-   "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
-   "date": "2026-12-17T03:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "4a95584816da",
-   "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-   "summary": "Materials that conduct electricity at room temperature without electrical resistance could revolutionize energy transmission, quantum technologies and many other technical applications. Typically, this phenomenon—known…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
-   "date": "2026-12-16T23:40+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "b7ff4fd8ce10",
-   "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
-   "summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
-   "date": "2026-12-16T23:20+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "a0926a337270",
-   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-   "date": "2026-12-16T23:03+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "3eea6106caa9",
-   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-   "date": "2026-12-16T21:08+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "70e35e507419",
-   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-   "date": "2026-12-16T18:53+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -142,32 +181,6 @@
    "klab": null
   },
   {
-   "id": "8b773eac72a2",
-   "title": "Antineutrinos Uncover Gaps in Interaction Models",
-   "summary": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics 19, s158] Published Wed Dec 16, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s158",
-   "date": "2026-12-16T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "f595c58ee8ae",
-   "title": "Filling a Vessel with Ultracold Neutrons",
-   "summary": "Author(s): Rachel Berkowitz A new facility’s first production run breaks the record for accumulating and storing the low-energy particles. [Physics 19, s152] Published Tue Dec 15, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s152",
-   "date": "2026-12-15T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
    "id": "9e857ab641c0",
    "title": "One of the biggest assumptions about dark matter may be wrong",
    "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues…",
@@ -178,19 +191,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "74b6d1800b94",
-   "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
-   "summary": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away…",
-   "source": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-   "date": "2026-12-14T14:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   }
  ],
@@ -203,7 +203,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "ScienceDaily",
@@ -213,12 +213,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 18
+   "kept": 20
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 6
+   "kept": 9
   },
   {
    "source": "Quanta Magazine",
@@ -232,7 +232,7 @@
   },
   {
    "source": "Government of India",
-   "ok": false,
+   "ok": true,
    "kept": 0
   }
  ]
