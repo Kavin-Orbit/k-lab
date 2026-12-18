@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-18T01:40+00:00",
+ "updated": "2026-12-18T13:40+00:00",
  "items": [
+  {
+   "id": "f1320d80b21a",
+   "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
+   "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps.…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
+   "date": "2026-12-18T13:40+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy111",
+    "label": "Practise: PHY111"
+   }
+  },
+  {
+   "id": "50a90c2d0cd6",
+   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "date": "2026-12-18T13:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "627a4fd0c7f0",
+   "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
+   "summary": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
+   "date": "2026-12-18T12:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "16e190267dbc",
+   "title": "A Gold View of the Blue Planet",
+   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "date": "2026-12-18T05:01+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/play/slingshot",
+    "label": "Play: Slingshot"
+   }
+  },
   {
    "id": "196fbe7aa7a3",
    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
@@ -51,58 +103,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "0ed14396baff",
-   "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
-   "summary": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
-   "date": "2026-12-17T20:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "9a3828d02b42",
-   "title": "Seeing empty electronic states more clearly than ever",
-   "summary": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-electronic-states.html",
-   "date": "2026-12-17T19:40+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "c2ad49231e8f",
-   "title": "Northern Coalsack Nebula",
-   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-   "date": "2026-12-17T17:13+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "6647ef55655b",
-   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "date": "2026-12-17T16:52+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -203,22 +203,22 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 20
+   "kept": 21
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Quanta Magazine",
