@@ -1,26 +1,13 @@
 {
- "updated": "2026-12-18T13:40+00:00",
+ "updated": "2026-12-19T01:38+00:00",
  "items": [
   {
-   "id": "f1320d80b21a",
-   "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
-   "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps.…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
-   "date": "2026-12-18T13:40+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/study/phy111",
-    "label": "Practise: PHY111"
-   }
-  },
-  {
-   "id": "50a90c2d0cd6",
-   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited…",
+   "id": "ad3cfad87fc2",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology…",
    "source": "NASA",
-   "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-   "date": "2026-12-18T13:00+00:00",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "date": "2026-12-18T23:22+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -28,12 +15,12 @@
    }
   },
   {
-   "id": "627a4fd0c7f0",
-   "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
-   "summary": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key…",
+   "id": "6742a3e39e28",
+   "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+   "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
-   "date": "2026-12-18T12:00+00:00",
+   "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+   "date": "2026-12-18T23:00+00:00",
    "topic": "light",
    "klab": {
     "href": "#/play/photon",
@@ -41,51 +28,38 @@
    }
   },
   {
-   "id": "16e190267dbc",
-   "title": "A Gold View of the Blue Planet",
-   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "date": "2026-12-18T05:01+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/play/slingshot",
-    "label": "Play: Slingshot"
-   }
-  },
-  {
-   "id": "196fbe7aa7a3",
-   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-   "date": "2026-12-17T23:11+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
-   }
-  },
-  {
-   "id": "6e8f6e5c9a75",
-   "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-   "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and…",
+   "id": "7bbffc5dbc42",
+   "title": "Physicists uncover a fundamental rule for magnetic memory switching",
+   "summary": "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-   "date": "2026-12-17T22:10+00:00",
-   "topic": "mechanics",
+   "link": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+   "date": "2026-12-18T21:20+00:00",
+   "topic": "em",
    "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
    }
   },
   {
-   "id": "a24f077cf66c",
-   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars…",
+   "id": "ce374bae5bb4",
+   "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
+   "summary": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
+   "date": "2026-12-18T20:40+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "49192e3bcbb2",
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the…",
    "source": "NASA",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-   "date": "2026-12-17T22:05+00:00",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "date": "2026-12-18T20:21+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -93,16 +67,65 @@
    }
   },
   {
-   "id": "a5cb54ea2ea3",
-   "title": "Extreme cold advance paves the way for interconnected quantum computers",
-   "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must…",
+   "id": "e6b723b27d6d",
+   "title": "Reading hidden polarization patterns with quantum light",
+   "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-   "date": "2026-12-17T22:00+00:00",
+   "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+   "date": "2026-12-18T20:20+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "51ed0d5ecf9a",
+   "title": "NASA Takes Quantum Communications to Skies",
+   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "date": "2026-12-18T19:22+00:00",
    "topic": "quantum",
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "ed5c71733373",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "date": "2026-12-18T16:56+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/projectile",
+    "label": "Try: air drag"
+   }
+  },
+  {
+   "id": "223864660bd3",
+   "title": "Why Does Nature Rhyme?",
+   "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+   "source": "Quanta Magazine",
+   "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "date": "2026-12-18T14:37+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
+   "id": "e724e6ec5c6f",
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds…",
+   "source": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "date": "2026-12-18T13:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -169,41 +192,18 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
-  },
-  {
-   "id": "9907e84373a5",
-   "title": "Reading a Tumor as a Material",
-   "summary": "Author(s): Haicen Yue Liquid-crystal physics offers clues to how invasive breast cancer organizes itself, potentially pointing to a prognostic tool and a possible avenue for treatment research. [Physics 19, 175]…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.175",
-   "date": "2026-12-16T10:00+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "9e857ab641c0",
-   "title": "One of the biggest assumptions about dark matter may be wrong",
-   "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-   "date": "2026-12-15T04:26+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "NASA",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "ScienceDaily",
@@ -213,7 +213,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 21
+   "kept": 24
   },
   {
    "source": "APS Physics",
@@ -223,7 +223,7 @@
   {
    "source": "Quanta Magazine",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "CERN",
@@ -232,7 +232,7 @@
   },
   {
    "source": "Government of India",
-   "ok": true,
+   "ok": false,
    "kept": 0
   }
  ]
