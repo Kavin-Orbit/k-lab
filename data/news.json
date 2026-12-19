@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:38+00:00",
+ "updated": "2026-12-19T13:22+00:00",
  "items": [
   {
    "id": "ad3cfad87fc2",
@@ -129,6 +129,32 @@
    }
   },
   {
+   "id": "55992f45904b",
+   "title": "New Measurement of Nuclear Size",
+   "summary": "Author(s): Philip Ball Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Physics 19, 179] Published Fri Dec 18, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.179",
+   "date": "2026-12-18T10:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "4e9fda10ba55",
+   "title": "A Break in the Ice: Superconductivity Near Zero Degrees Celsius",
+   "summary": "Author(s): Michael Schirber A pressurized hydrogen-rich material exhibits a record-high superconducting transition at water-freezing temperatures, as measured by three independent teams. [Physics 19, 182] Published Fri…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.182",
+   "date": "2026-12-18T10:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
    "id": "f3f1c53faa9d",
    "title": "Mechanical Device Learns from Environment",
    "summary": "Author(s): Sachin Rawat Researchers have constructed complex spring structures that occupy different stiffness states in response to changes in external forces. [Physics 19, 176] Published Thu Dec 17, 2026",
@@ -155,19 +181,6 @@
    }
   },
   {
-   "id": "89b5f9ec08de",
-   "title": "The Heaviest Gold Nuclei Are Tightly Bound",
-   "summary": "Author(s): Charles Day New mass measurements of heavy, neutron-rich nuclei uncover surprising anomalies in binding energies. [Physics 19, s167] Published Thu Dec 17, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s167",
-   "date": "2026-12-17T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
    "id": "64911532ff46",
    "title": "A clever physics trick could capture the sunlight that solar panels miss",
    "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar…",
@@ -178,19 +191,6 @@
    "klab": {
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "3b15f84b6694",
-   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-   "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
-   "source": "Quanta Magazine",
-   "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-   "date": "2026-12-16T14:55+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   }
  ],
@@ -203,12 +203,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Phys.org",
@@ -218,7 +218,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 8
+   "kept": 10
   },
   {
    "source": "Quanta Magazine",
@@ -232,7 +232,7 @@
   },
   {
    "source": "Government of India",
-   "ok": false,
+   "ok": true,
    "kept": 0
   }
  ]
