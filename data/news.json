@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-19T13:22+00:00",
+ "updated": "2026-12-20T01:31+00:00",
  "items": [
+  {
+   "id": "19bca94cbf46",
+   "title": "First images from Roman telescope foretell bright future",
+   "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+   "date": "2026-12-19T20:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "0691e552f795",
+   "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
+   "summary": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
+   "date": "2026-12-19T19:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "6e41f640b34b",
+   "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+   "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+   "date": "2026-12-19T19:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
   {
    "id": "ad3cfad87fc2",
    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
@@ -28,32 +67,6 @@
    }
   },
   {
-   "id": "7bbffc5dbc42",
-   "title": "Physicists uncover a fundamental rule for magnetic memory switching",
-   "summary": "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
-   "date": "2026-12-18T21:20+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "ce374bae5bb4",
-   "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
-   "summary": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
-   "date": "2026-12-18T20:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
    "id": "49192e3bcbb2",
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the…",
@@ -64,19 +77,6 @@
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "e6b723b27d6d",
-   "title": "Reading hidden polarization patterns with quantum light",
-   "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-   "date": "2026-12-18T20:20+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -208,12 +208,12 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 24
+   "kept": 22
   },
   {
    "source": "APS Physics",
