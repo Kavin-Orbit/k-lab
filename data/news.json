@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:31+00:00",
+ "updated": "2026-12-20T13:29+00:00",
  "items": [
   {
    "id": "19bca94cbf46",
@@ -203,12 +203,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 6
+   "kept": 4
   },
   {
    "source": "Phys.org",
