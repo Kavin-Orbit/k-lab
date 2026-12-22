@@ -1,23 +1,26 @@
 {
- "updated": "2026-12-21T13:43+00:00",
+ "updated": "2026-12-22T01:52+00:00",
  "items": [
   {
-   "id": "2999260ce3b9",
-   "title": "A Dutch train platform reveals the physics of waiting",
-   "summary": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go…",
+   "id": "b3215b67b26b",
+   "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+   "summary": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
-   "date": "2026-12-21T05:00+00:00",
-   "topic": null,
-   "klab": null
+   "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+   "date": "2026-12-22T00:20+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
   },
   {
-   "id": "19bca94cbf46",
-   "title": "First images from Roman telescope foretell bright future",
-   "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-   "date": "2026-12-19T20:00+00:00",
+   "id": "9c6d38979381",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "date": "2026-12-21T23:43+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -25,12 +28,12 @@
    }
   },
   {
-   "id": "0691e552f795",
-   "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
-   "summary": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their…",
+   "id": "6975b2f706c9",
+   "title": "The anatomy of color: Researchers decode the responses of individual retinal cells",
+   "summary": "A half-second pulse of red light is all it takes to observe how individual cells in the human retina respond. Researchers at ICTER have become the first to distinguish the three types of cone photoreceptors based on…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
-   "date": "2026-12-19T19:00+00:00",
+   "link": "https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html",
+   "date": "2026-12-21T23:20+00:00",
    "topic": "light",
    "klab": {
     "href": "#/play/photon",
@@ -38,16 +41,104 @@
    }
   },
   {
-   "id": "6e41f640b34b",
-   "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-   "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed…",
+   "id": "7546275d322a",
+   "title": "Noise is the hidden ingredient that makes living crystals ripple",
+   "summary": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-   "date": "2026-12-19T19:00+00:00",
+   "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
+   "date": "2026-12-21T22:20+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy111",
+    "label": "Practise: PHY111"
+   }
+  },
+  {
+   "id": "ba5d7cd7c59a",
+   "title": "New insights into why the smallest plastic particles can be most harmful to health",
+   "summary": "Using a new method to create more realistic plastic fragments, a team at McGill University's Macdonald Campus found that the plastic becomes more reactive as particle size is reduced to the nanoscale, resulting in…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-insights-smallest-plastic-particles-health.html",
+   "date": "2026-12-21T22:20+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "bd01c2ae5899",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "date": "2026-12-21T22:06+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "902666763456",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "date": "2026-12-21T21:27+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "717fa5069c5d",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "date": "2026-12-21T21:05+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "8471bf1306d2",
+   "title": "The Hidden Debt of Writing with AI",
+   "summary": "Author(s): Mark Buchanan* AI can sharpen scientific writing, but outsourcing too much of the process can hinder our growth as writers—and thinkers. [Physics 19, 178] Published Mon Dec 21, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.178",
+   "date": "2026-12-21T10:00+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
+   "id": "883de69f22dc",
+   "title": "Magnetic-Field-Free Control of Josephson Diodes",
+   "summary": "Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions. [Physics 19, 180] Published Mon Dec 21, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.180",
+   "date": "2026-12-21T10:00+00:00",
    "topic": "em",
    "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
+    "href": "#/lab/slit",
+    "label": "Try: double slit"
+   }
+  },
+  {
+   "id": "ff944a1e2405",
+   "title": "Harnessing Tin Defects in Diamond",
+   "summary": "Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states easier to address. [Physics 19, s159] Published Mon Dec 21, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s159",
+   "date": "2026-12-21T10:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
    }
   },
   {
@@ -77,58 +168,6 @@
    }
   },
   {
-   "id": "ad3cfad87fc2",
-   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "date": "2026-12-18T23:22+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "49192e3bcbb2",
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "date": "2026-12-18T20:21+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "51ed0d5ecf9a",
-   "title": "NASA Takes Quantum Communications to Skies",
-   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "date": "2026-12-18T19:22+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "ed5c71733373",
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "date": "2026-12-18T16:56+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/projectile",
-    "label": "Try: air drag"
-   }
-  },
-  {
    "id": "223864660bd3",
    "title": "Why Does Nature Rhyme?",
    "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
@@ -150,57 +189,18 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
-  },
-  {
-   "id": "55992f45904b",
-   "title": "New Measurement of Nuclear Size",
-   "summary": "Author(s): Philip Ball Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Physics 19, 179] Published Fri Dec 18, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.179",
-   "date": "2026-12-18T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "4e9fda10ba55",
-   "title": "A Break in the Ice: Superconductivity Near Zero Degrees Celsius",
-   "summary": "Author(s): Michael Schirber A pressurized hydrogen-rich material exhibits a record-high superconducting transition at water-freezing temperatures, as measured by three independent teams. [Physics 19, 182] Published Fri…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.182",
-   "date": "2026-12-18T10:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "f3f1c53faa9d",
-   "title": "Mechanical Device Learns from Environment",
-   "summary": "Author(s): Sachin Rawat Researchers have constructed complex spring structures that occupy different stiffness states in response to changes in external forces. [Physics 19, 176] Published Thu Dec 17, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.176",
-   "date": "2026-12-17T10:00+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/study/phy111",
-    "label": "Practise: PHY111"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "NASA",
    "ok": true,
-   "kept": 4
+   "kept": 8
   },
   {
    "source": "ScienceDaily",
@@ -210,12 +210,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 20
+   "kept": 17
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 8
+   "kept": 11
   },
   {
    "source": "Quanta Magazine",
