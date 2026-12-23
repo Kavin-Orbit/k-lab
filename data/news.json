@@ -1,17 +1,131 @@
 {
- "updated": "2026-12-22T13:42+00:00",
+ "updated": "2026-12-23T01:47+00:00",
  "items": [
   {
-   "id": "b3215b67b26b",
-   "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
-   "summary": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and…",
+   "id": "833b2ff83934",
+   "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+   "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
-   "date": "2026-12-22T00:20+00:00",
+   "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+   "date": "2026-12-23T00:40+00:00",
+   "topic": null,
+   "klab": null
+  },
+  {
+   "id": "83d39baf634b",
+   "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+   "summary": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
+   "date": "2026-12-22T23:40+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/spacetime",
+    "label": "Try: spacetime"
+   }
+  },
+  {
+   "id": "671b8773d328",
+   "title": "Three time crystals on a chip lock into a shared rhythm",
+   "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI)…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+   "date": "2026-12-22T23:20+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "892ee1f74838",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "date": "2026-12-22T22:28+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "b3480faf3a2c",
+   "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+   "summary": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+   "date": "2026-12-22T22:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "672bfcba4e54",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "date": "2026-12-22T20:29+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "a63d4eb14520",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "date": "2026-12-22T15:57+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "9cbfdf17dbf2",
+   "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+   "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+   "date": "2026-12-22T13:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/pendulum",
+    "label": "Try: double pendulum"
+   }
+  },
+  {
+   "id": "d81f5957376b",
+   "title": "A Possible Hint of a Mighty WIMP",
+   "summary": "Author(s): Abigail M. Kopec A lone, high-energy event in the LUX-ZEPLIN detector is consistent with an interaction involving a weakly interacting massive particle—raising hopes that the detector might have caught a…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.177",
+   "date": "2026-12-22T10:00+00:00",
    "topic": "quantum",
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "75160d59aeaa",
+   "title": "How Current Destroys Superconductivity",
+   "summary": "Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip turn out to be equivalent. [Physics 19, s161] Published Tue Dec 22, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s161",
+   "date": "2026-12-22T10:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
    }
   },
   {
@@ -25,84 +139,6 @@
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "6975b2f706c9",
-   "title": "The anatomy of color: Researchers decode the responses of individual retinal cells",
-   "summary": "A half-second pulse of red light is all it takes to observe how individual cells in the human retina respond. Researchers at ICTER have become the first to distinguish the three types of cone photoreceptors based on…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html",
-   "date": "2026-12-21T23:20+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "7546275d322a",
-   "title": "Noise is the hidden ingredient that makes living crystals ripple",
-   "summary": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
-   "date": "2026-12-21T22:20+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/study/phy111",
-    "label": "Practise: PHY111"
-   }
-  },
-  {
-   "id": "ba5d7cd7c59a",
-   "title": "New insights into why the smallest plastic particles can be most harmful to health",
-   "summary": "Using a new method to create more realistic plastic fragments, a team at McGill University's Macdonald Campus found that the plastic becomes more reactive as particle size is reduced to the nanoscale, resulting in…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-insights-smallest-plastic-particles-health.html",
-   "date": "2026-12-21T22:20+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "bd01c2ae5899",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "date": "2026-12-21T22:06+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
-   }
-  },
-  {
-   "id": "902666763456",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "date": "2026-12-21T21:27+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
-   }
-  },
-  {
-   "id": "717fa5069c5d",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "date": "2026-12-21T21:05+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
    }
   },
   {
@@ -126,19 +162,6 @@
    "klab": {
     "href": "#/lab/slit",
     "label": "Try: double slit"
-   }
-  },
-  {
-   "id": "ff944a1e2405",
-   "title": "Harnessing Tin Defects in Diamond",
-   "summary": "Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states easier to address. [Physics 19, s159] Published Mon Dec 21, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s159",
-   "date": "2026-12-21T10:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -166,29 +189,6 @@
     "href": "#/play/photon",
     "label": "Play: Photon"
    }
-  },
-  {
-   "id": "223864660bd3",
-   "title": "Why Does Nature Rhyme?",
-   "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-   "source": "Quanta Magazine",
-   "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-   "date": "2026-12-18T14:37+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "e724e6ec5c6f",
-   "title": "Evidence stacks up: Webb details some of first stars to form",
-   "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds…",
-   "source": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-   "date": "2026-12-18T13:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
   }
  ],
  "sources": [
@@ -205,17 +205,17 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 17
+   "kept": 19
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "Quanta Magazine",
