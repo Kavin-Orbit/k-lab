@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-23T01:47+00:00",
+ "updated": "2026-12-23T13:42+00:00",
  "items": [
+  {
+   "id": "cdf47d3367e2",
+   "title": "Sodium superoxide: A new window into quantum magnetism",
+   "summary": "Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamentally from those of conventional materials. Among them, low-dimensional quantum…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html",
+   "date": "2026-12-23T02:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
   {
    "id": "833b2ff83934",
    "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
@@ -48,19 +61,6 @@
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "b3480faf3a2c",
-   "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
-   "summary": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
-   "date": "2026-12-22T22:00+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -200,7 +200,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "ScienceDaily",
@@ -210,12 +210,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 19
+   "kept": 18
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "Quanta Magazine",
