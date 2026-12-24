@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-24T01:47+00:00",
+ "updated": "2026-12-24T13:41+00:00",
  "items": [
+  {
+   "id": "53d02477aa32",
+   "title": "Gallium oxide detector achieves improved energy resolution",
+   "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+   "date": "2026-12-24T12:40+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "678f81bc44e4",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "date": "2026-12-24T10:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
   {
    "id": "904a9c6ad9d2",
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -54,19 +80,6 @@
    }
   },
   {
-   "id": "ceed2fb8a6b1",
-   "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-   "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-   "date": "2026-12-23T19:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
    "id": "3697408abb7c",
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
@@ -86,19 +99,6 @@
    "source": "NASA",
    "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
    "date": "2026-12-23T16:02+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "9a7fbc32d1b1",
-   "title": "Christmas in Low Earth Orbit",
-   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "date": "2026-12-23T15:53+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -211,7 +211,7 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 6
+   "kept": 4
   },
   {
    "source": "Phys.org",
@@ -221,7 +221,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 12
+   "kept": 9
   },
   {
    "source": "Quanta Magazine",
