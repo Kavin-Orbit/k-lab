@@ -1,62 +1,13 @@
 {
- "updated": "2026-12-23T13:42+00:00",
+ "updated": "2026-12-24T01:47+00:00",
  "items": [
   {
-   "id": "cdf47d3367e2",
-   "title": "Sodium superoxide: A new window into quantum magnetism",
-   "summary": "Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamentally from those of conventional materials. Among them, low-dimensional quantum…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html",
-   "date": "2026-12-23T02:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "833b2ff83934",
-   "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
-   "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-   "date": "2026-12-23T00:40+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "83d39baf634b",
-   "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
-   "summary": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
-   "date": "2026-12-22T23:40+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/spacetime",
-    "label": "Try: spacetime"
-   }
-  },
-  {
-   "id": "671b8773d328",
-   "title": "Three time crystals on a chip lock into a shared rhythm",
-   "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI)…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-   "date": "2026-12-22T23:20+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "892ee1f74838",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is…",
+   "id": "904a9c6ad9d2",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
    "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "date": "2026-12-22T22:28+00:00",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "date": "2026-12-23T22:42+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -64,29 +15,146 @@
    }
   },
   {
-   "id": "672bfcba4e54",
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "date": "2026-12-22T20:29+00:00",
-   "topic": "space",
+   "id": "3a4e83b0015b",
+   "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+   "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+   "date": "2026-12-23T21:40+00:00",
+   "topic": "light",
    "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
+    "href": "#/play/photon",
+    "label": "Play: Photon"
    }
   },
   {
-   "id": "a63d4eb14520",
-   "title": "Space Out in the Large Magellanic Cloud",
-   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that…",
+   "id": "21358af2c840",
+   "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+   "summary": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+   "date": "2026-12-23T20:20+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "98a00f18c9f9",
+   "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
+   "summary": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
+   "date": "2026-12-23T19:40+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "ceed2fb8a6b1",
+   "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+   "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+   "date": "2026-12-23T19:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "3697408abb7c",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "date": "2026-12-22T15:57+00:00",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "date": "2026-12-23T17:00+00:00",
    "topic": "space",
    "klab": {
-    "href": "#/sky",
-    "label": "Open: tonight’s sky"
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "8599d398195c",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "date": "2026-12-23T16:02+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "9a7fbc32d1b1",
+   "title": "Christmas in Low Earth Orbit",
+   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "date": "2026-12-23T15:53+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "09cdfd4e23d6",
+   "title": "Climbing a Molecule’s Vibrational Ladder",
+   "summary": "Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale. [Physics 19, s164]…",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s164",
+   "date": "2026-12-23T10:00+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/lab/tunnel",
+    "label": "Try: quantum tunnelling"
+   }
+  },
+  {
+   "id": "95924bf190d8",
+   "title": "A Faster Way to Model the Gravitational-Wave Background",
+   "summary": "Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that produce the low-frequency background of gravitational waves. [Physics 19, s168] Published Wed Dec 23, 2026",
+   "source": "APS Physics",
+   "link": "http://link.aps.org/doi/10.1103/Physics.19.s168",
+   "date": "2026-12-23T10:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "3ca53c14e317",
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+   "source": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "date": "2026-12-23T09:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "fce454b5ac9c",
+   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+   "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+   "date": "2026-12-22T19:08+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -127,75 +195,13 @@
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
    }
-  },
-  {
-   "id": "9c6d38979381",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "date": "2026-12-21T23:43+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "8471bf1306d2",
-   "title": "The Hidden Debt of Writing with AI",
-   "summary": "Author(s): Mark Buchanan* AI can sharpen scientific writing, but outsourcing too much of the process can hinder our growth as writers—and thinkers. [Physics 19, 178] Published Mon Dec 21, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.178",
-   "date": "2026-12-21T10:00+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "883de69f22dc",
-   "title": "Magnetic-Field-Free Control of Josephson Diodes",
-   "summary": "Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions. [Physics 19, 180] Published Mon Dec 21, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.180",
-   "date": "2026-12-21T10:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/lab/slit",
-    "label": "Try: double slit"
-   }
-  },
-  {
-   "id": "ada98ff0ad61",
-   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-   "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "date": "2026-12-19T14:39+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "4147fbfba0fb",
-   "title": "A 72-year-old invention could unlock more powerful quantum computers",
-   "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-   "date": "2026-12-19T14:11+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "NASA",
@@ -205,22 +211,22 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 18
+   "kept": 23
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "Quanta Magazine",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CERN",
