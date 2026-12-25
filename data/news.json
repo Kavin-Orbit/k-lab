@@ -1,13 +1,52 @@
 {
- "updated": "2026-12-24T13:41+00:00",
+ "updated": "2026-12-25T01:46+00:00",
  "items": [
   {
-   "id": "53d02477aa32",
-   "title": "Gallium oxide detector achieves improved energy resolution",
-   "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+   "id": "f31ac22d01ae",
+   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+   "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
-   "date": "2026-12-24T12:40+00:00",
+   "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "date": "2026-12-24T19:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "d8bd60a05090",
+   "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+   "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+   "date": "2026-12-24T17:20+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "977611e81358",
+   "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+   "summary": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+   "date": "2026-12-24T16:20+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "a974da8084bd",
+   "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
+   "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
+   "date": "2026-12-24T15:40+00:00",
    "topic": "light",
    "klab": {
     "href": "#/play/photon",
@@ -38,45 +77,6 @@
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "3a4e83b0015b",
-   "title": "Physicists use light to 'see' an atom, without actually illuminating it",
-   "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-   "date": "2026-12-23T21:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "21358af2c840",
-   "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
-   "summary": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
-   "date": "2026-12-23T20:20+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "98a00f18c9f9",
-   "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
-   "summary": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
-   "date": "2026-12-23T19:40+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
    }
   },
   {
@@ -216,7 +216,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 23
+   "kept": 25
   },
   {
    "source": "APS Physics",
