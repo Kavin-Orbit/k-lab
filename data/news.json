@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T01:46+00:00",
+ "updated": "2026-12-25T13:34+00:00",
  "items": [
+  {
+   "id": "a54db739b542",
+   "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+   "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-molecular-properties.html",
+   "date": "2026-12-25T12:00+00:00",
+   "topic": null,
+   "klab": null
+  },
   {
    "id": "f31ac22d01ae",
    "title": "Custom protein scaffolds guide crystal growth with atomic precision",
@@ -38,19 +48,6 @@
    "klab": {
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
-   }
-  },
-  {
-   "id": "a974da8084bd",
-   "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
-   "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
-   "date": "2026-12-24T15:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -201,12 +198,12 @@
   {
    "source": "ESA",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "NASA",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "ScienceDaily",
@@ -221,7 +218,7 @@
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "source": "Quanta Magazine",
