@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-26T13:27+00:00",
+ "updated": "2026-12-27T01:42+00:00",
  "items": [
+  {
+   "id": "75186a84b36d",
+   "title": "Computer simulations challenge the idea that the womb is completely dark",
+   "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+   "date": "2026-12-26T15:00+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "023c9c00d358",
+   "title": "James Webb spots a monster black hole from the dawn of time",
+   "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "date": "2026-12-26T10:08+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
   {
    "id": "a54db739b542",
    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
@@ -35,19 +61,6 @@
    "klab": {
     "href": "#/play/photon",
     "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "977611e81358",
-   "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-   "summary": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
-   "date": "2026-12-24T16:20+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
    }
   },
   {
@@ -179,19 +192,6 @@
     "href": "#/lab/box",
     "label": "Try: particle in a box"
    }
-  },
-  {
-   "id": "75160d59aeaa",
-   "title": "How Current Destroys Superconductivity",
-   "summary": "Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip turn out to be equivalent. [Physics 19, s161] Published Tue Dec 22, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s161",
-   "date": "2026-12-22T10:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
   }
  ],
  "sources": [
@@ -208,7 +208,7 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "Phys.org",
