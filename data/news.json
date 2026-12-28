@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-28T01:52+00:00",
+ "updated": "2026-12-28T13:46+00:00",
  "items": [
+  {
+   "id": "93477d68b7df",
+   "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
+   "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+   "date": "2026-12-28T11:40+00:00",
+   "topic": "light",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
   {
    "id": "75186a84b36d",
    "title": "Computer simulations challenge the idea that the womb is completely dark",
@@ -48,19 +61,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "d8bd60a05090",
-   "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-   "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-   "date": "2026-12-24T17:20+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -203,7 +203,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "ScienceDaily",
@@ -213,12 +213,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 7
+   "kept": 4
   },
   {
    "source": "Quanta Magazine",
