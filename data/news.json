@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-29T02:52+00:00",
+ "updated": "2026-12-29T13:43+00:00",
  "items": [
+  {
+   "id": "1fd9afdc0104",
+   "title": "Layered superconductor withstands extreme magnetic fields",
+   "summary": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+   "date": "2026-12-29T11:40+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
   {
    "id": "05d497433132",
    "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
@@ -38,19 +51,6 @@
    "klab": {
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "349e4aaffa44",
-   "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-   "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
-   "date": "2026-12-28T19:00+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
    }
   },
   {
@@ -119,19 +119,6 @@
    }
   },
   {
-   "id": "678f81bc44e4",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "date": "2026-12-24T10:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
    "id": "09cdfd4e23d6",
    "title": "Climbing a Molecule’s Vibrational Ladder",
    "summary": "Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale. [Physics 19, s164]…",
@@ -182,19 +169,6 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
-  },
-  {
-   "id": "d81f5957376b",
-   "title": "A Possible Hint of a Mighty WIMP",
-   "summary": "Author(s): Abigail M. Kopec A lone, high-energy event in the LUX-ZEPLIN detector is consistent with an interaction involving a weakly interacting massive particle—raising hopes that the detector might have caught a…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.177",
-   "date": "2026-12-22T10:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
   }
  ],
  "sources": [
@@ -206,22 +180,22 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 4
+   "kept": 2
   },
   {
    "source": "Quanta Magazine",
