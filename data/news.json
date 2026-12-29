@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T13:46+00:00",
+ "updated": "2026-12-29T02:52+00:00",
  "items": [
   {
-   "id": "93477d68b7df",
-   "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
-   "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include…",
+   "id": "05d497433132",
+   "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+   "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
-   "date": "2026-12-28T11:40+00:00",
+   "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+   "date": "2026-12-28T23:40+00:00",
    "topic": "light",
    "klab": {
     "href": "#/play/photon",
@@ -15,16 +15,94 @@
    }
   },
   {
-   "id": "75186a84b36d",
-   "title": "Computer simulations challenge the idea that the womb is completely dark",
-   "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would…",
+   "id": "262a61d1b9c3",
+   "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+   "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through…",
    "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-   "date": "2026-12-26T15:00+00:00",
-   "topic": "light",
+   "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+   "date": "2026-12-28T21:00+00:00",
+   "topic": "mechanics",
+   "klab": {
+    "href": "#/study/phy111",
+    "label": "Practise: PHY111"
+   }
+  },
+  {
+   "id": "0da56662dc36",
+   "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+   "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+   "date": "2026-12-28T19:10+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "349e4aaffa44",
+   "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+   "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+   "date": "2026-12-28T19:00+00:00",
+   "topic": "em",
    "klab": {
     "href": "#/play/photon",
     "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "610a3842738a",
+   "title": "Strange distortions in cosmic light could unmask dark matter",
+   "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+   "date": "2026-12-28T16:53+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/play/photon",
+    "label": "Play: Photon"
+   }
+  },
+  {
+   "id": "1f716324e265",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "date": "2026-12-28T15:25+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "bece170f3a83",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "date": "2026-12-28T15:13+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "f9f85d01fbce",
+   "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+   "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+   "date": "2026-12-28T01:38+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
    }
   },
   {
@@ -41,74 +119,12 @@
    }
   },
   {
-   "id": "a54db739b542",
-   "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-   "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-molecular-properties.html",
-   "date": "2026-12-25T12:00+00:00",
-   "topic": null,
-   "klab": null
-  },
-  {
-   "id": "f31ac22d01ae",
-   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-   "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-   "date": "2026-12-24T19:00+00:00",
-   "topic": "quantum",
-   "klab": {
-    "href": "#/lab/box",
-    "label": "Try: particle in a box"
-   }
-  },
-  {
    "id": "678f81bc44e4",
    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
    "source": "NASA",
    "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
    "date": "2026-12-24T10:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "904a9c6ad9d2",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "date": "2026-12-23T22:42+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "3697408abb7c",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "date": "2026-12-23T17:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "8599d398195c",
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "date": "2026-12-23T16:02+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -168,19 +184,6 @@
    }
   },
   {
-   "id": "9cbfdf17dbf2",
-   "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-   "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-   "date": "2026-12-22T13:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/pendulum",
-    "label": "Try: double pendulum"
-   }
-  },
-  {
    "id": "d81f5957376b",
    "title": "A Possible Hint of a Mighty WIMP",
    "summary": "Author(s): Abigail M. Kopec A lone, high-energy event in the LUX-ZEPLIN detector is consistent with an interaction involving a weakly interacting massive particle—raising hopes that the detector might have caught a…",
@@ -203,12 +206,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 3
+   "kept": 5
   },
   {
    "source": "Phys.org",
