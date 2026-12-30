@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:46+00:00",
+ "updated": "2026-12-30T13:39+00:00",
  "items": [
   {
    "id": "79f53fa444ad",
@@ -143,52 +143,13 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
-  },
-  {
-   "id": "09cdfd4e23d6",
-   "title": "Climbing a Molecule’s Vibrational Ladder",
-   "summary": "Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale. [Physics 19, s164]…",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s164",
-   "date": "2026-12-23T10:00+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/lab/tunnel",
-    "label": "Try: quantum tunnelling"
-   }
-  },
-  {
-   "id": "95924bf190d8",
-   "title": "A Faster Way to Model the Gravitational-Wave Background",
-   "summary": "Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that produce the low-frequency background of gravitational waves. [Physics 19, s168] Published Wed Dec 23, 2026",
-   "source": "APS Physics",
-   "link": "http://link.aps.org/doi/10.1103/Physics.19.s168",
-   "date": "2026-12-23T10:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "3ca53c14e317",
-   "title": "Latest updates: BepiColombo's arrival at Mercury",
-   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-   "source": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "date": "2026-12-23T09:00+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
   }
  ],
  "sources": [
   {
    "source": "ESA",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "NASA",
@@ -203,12 +164,12 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "APS Physics",
    "ok": true,
-   "kept": 2
+   "kept": 0
   },
   {
    "source": "Quanta Magazine",
