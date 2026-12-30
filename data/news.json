@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-29T13:43+00:00",
+ "updated": "2026-12-30T01:46+00:00",
  "items": [
+  {
+   "id": "79f53fa444ad",
+   "title": "The “impossible” LED breakthrough that could change everything",
+   "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+   "date": "2026-12-29T23:07+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "252588ca0c08",
+   "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+   "summary": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+   "date": "2026-12-29T16:00+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "7f944f5ff2eb",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "date": "2026-12-29T15:23+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
   {
    "id": "1fd9afdc0104",
    "title": "Layered superconductor withstands extreme magnetic fields",
@@ -38,19 +77,6 @@
    "klab": {
     "href": "#/study/phy111",
     "label": "Practise: PHY111"
-   }
-  },
-  {
-   "id": "0da56662dc36",
-   "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
-   "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
-   "date": "2026-12-28T19:10+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -156,19 +182,6 @@
     "href": "#/lab/kepler",
     "label": "Try: Kepler orbits"
    }
-  },
-  {
-   "id": "fce454b5ac9c",
-   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-   "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-   "date": "2026-12-22T19:08+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
   }
  ],
  "sources": [
@@ -180,7 +193,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "ScienceDaily",
@@ -190,7 +203,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 27
+   "kept": 25
   },
   {
    "source": "APS Physics",
