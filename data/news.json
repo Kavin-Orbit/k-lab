@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-30T13:39+00:00",
+ "updated": "2026-12-31T01:44+00:00",
  "items": [
+  {
+   "id": "495b3cf36960",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "date": "2026-12-30T19:21+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "8b187759e9aa",
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "date": "2026-12-30T19:07+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "f95abfa994ed",
+   "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+   "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+   "date": "2026-12-30T17:00+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
+  {
+   "id": "a1e43c342345",
+   "title": "Snowy Chicago",
+   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "date": "2026-12-30T16:33+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "8cbeb30fe2b4",
+   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "date": "2026-12-30T15:20+00:00",
+   "topic": "em",
+   "klab": {
+    "href": "#/study/phy112",
+    "label": "Practise: PHY112"
+   }
+  },
+  {
+   "id": "3aca54203805",
+   "title": "A new family of exotic particles made entirely of charm quarks",
+   "summary": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+   "date": "2026-12-30T15:10+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
   {
    "id": "79f53fa444ad",
    "title": "The “impossible” LED breakthrough that could change everything",
@@ -54,32 +132,6 @@
    }
   },
   {
-   "id": "05d497433132",
-   "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-   "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
-   "date": "2026-12-28T23:40+00:00",
-   "topic": "light",
-   "klab": {
-    "href": "#/play/photon",
-    "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "262a61d1b9c3",
-   "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-   "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-   "date": "2026-12-28T21:00+00:00",
-   "topic": "mechanics",
-   "klab": {
-    "href": "#/study/phy111",
-    "label": "Practise: PHY111"
-   }
-  },
-  {
    "id": "610a3842738a",
    "title": "Strange distortions in cosmic light could unmask dark matter",
    "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
@@ -90,32 +142,6 @@
    "klab": {
     "href": "#/play/photon",
     "label": "Play: Photon"
-   }
-  },
-  {
-   "id": "1f716324e265",
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "date": "2026-12-28T15:25+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "bece170f3a83",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "date": "2026-12-28T15:13+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
    }
   },
   {
@@ -130,19 +156,6 @@
     "href": "#/study/phy112",
     "label": "Practise: PHY112"
    }
-  },
-  {
-   "id": "023c9c00d358",
-   "title": "James Webb spots a monster black hole from the dawn of time",
-   "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-   "date": "2026-12-26T10:08+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
   }
  ],
  "sources": [
@@ -154,17 +167,17 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 24
+   "kept": 20
   },
   {
    "source": "APS Physics",
