@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:50+00:00",
+ "updated": "2027-01-01T13:40+00:00",
  "items": [
   {
    "id": "4811db8ae017",
@@ -167,7 +167,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "ScienceDaily",
@@ -177,7 +177,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "APS Physics",
