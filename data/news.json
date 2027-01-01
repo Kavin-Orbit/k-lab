@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-31T13:41+00:00",
+ "updated": "2027-01-01T01:50+00:00",
  "items": [
+  {
+   "id": "4811db8ae017",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching…",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "date": "2026-12-31T17:00+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/sky",
+    "label": "Open: tonight’s sky"
+   }
+  },
+  {
+   "id": "5b424e8697cd",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space…",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "date": "2026-12-31T15:38+00:00",
+   "topic": "space",
+   "klab": {
+    "href": "#/lab/kepler",
+    "label": "Try: Kepler orbits"
+   }
+  },
+  {
+   "id": "156fb179bc16",
+   "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+   "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other…",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+   "date": "2026-12-31T14:40+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/gauss",
+    "label": "Try: field lines"
+   }
+  },
   {
    "id": "495b3cf36960",
    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
@@ -38,32 +77,6 @@
    "klab": {
     "href": "#/lab/box",
     "label": "Try: particle in a box"
-   }
-  },
-  {
-   "id": "a1e43c342345",
-   "title": "Snowy Chicago",
-   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-   "date": "2026-12-30T16:33+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "8cbeb30fe2b4",
-   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-   "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-   "date": "2026-12-30T15:20+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
    }
   },
   {
@@ -106,25 +119,12 @@
    }
   },
   {
-   "id": "7f944f5ff2eb",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "date": "2026-12-29T15:23+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "1fd9afdc0104",
-   "title": "Layered superconductor withstands extreme magnetic fields",
-   "summary": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many…",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
-   "date": "2026-12-29T11:40+00:00",
+   "id": "8cbeb30fe2b4",
+   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "date": "2026-12-29T07:06+00:00",
    "topic": "em",
    "klab": {
     "href": "#/study/phy112",
@@ -167,7 +167,7 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "ScienceDaily",
@@ -177,7 +177,7 @@
   {
    "source": "Phys.org",
    "ok": true,
-   "kept": 19
+   "kept": 15
   },
   {
    "source": "APS Physics",
