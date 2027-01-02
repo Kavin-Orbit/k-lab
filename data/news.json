@@ -1,6 +1,19 @@
 {
- "updated": "2027-01-01T13:40+00:00",
+ "updated": "2027-01-02T01:40+00:00",
  "items": [
+  {
+   "id": "67a1fd49f875",
+   "title": "CERN may have just uncovered the hidden structure of empty space",
+   "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected…",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "date": "2027-01-01T13:46+00:00",
+   "topic": "quantum",
+   "klab": {
+    "href": "#/lab/box",
+    "label": "Try: particle in a box"
+   }
+  },
   {
    "id": "4811db8ae017",
    "title": "What’s Up: January 2027 Skywatching Tips from NASA",
@@ -143,19 +156,6 @@
     "href": "#/play/photon",
     "label": "Play: Photon"
    }
-  },
-  {
-   "id": "f9f85d01fbce",
-   "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-   "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual…",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-   "date": "2026-12-28T01:38+00:00",
-   "topic": "em",
-   "klab": {
-    "href": "#/study/phy112",
-    "label": "Practise: PHY112"
-   }
   }
  ],
  "sources": [
@@ -172,7 +172,7 @@
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "Phys.org",
