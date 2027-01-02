@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:40+00:00",
+ "updated": "2027-01-02T13:33+00:00",
  "items": [
   {
    "id": "67a1fd49f875",
@@ -60,19 +60,6 @@
    "source": "NASA",
    "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
    "date": "2026-12-30T19:21+00:00",
-   "topic": "space",
-   "klab": {
-    "href": "#/lab/kepler",
-    "label": "Try: Kepler orbits"
-   }
-  },
-  {
-   "id": "8b187759e9aa",
-   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-   "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in…",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-   "date": "2026-12-30T19:07+00:00",
    "topic": "space",
    "klab": {
     "href": "#/lab/kepler",
@@ -167,12 +154,12 @@
   {
    "source": "NASA",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "ScienceDaily",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "Phys.org",
